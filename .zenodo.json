@@ -1,0 +1,38 @@
+{
+  "title": "Iran Master's Computer Engineering Entrance Exam (Konkur) Question Budget & Rank Medians Dataset (1386–1405)",
+  "upload_type": "dataset",
+  "description": "<p>Aggregate open dataset compiled by <a href=\"https://kunkurcomputer.ir\">Konkur Computer (kunkurcomputer.ir)</a> covering 17–20 years of official Iranian Master's Computer Engineering (Set 1277), Information Technology (Set 1276), and Computer Science (Set 1209) entrance exam question counts per subject, plus zero-PII rank-band median and quartile percentages.</p><ul><li>Interactive Budget Heatmap: <a href=\"https://kunkurcomputer.ir/budget\">https://kunkurcomputer.ir/budget</a></li><li>1406 Rank Estimator (1,928 Real Scorecards): <a href=\"https://kunkurcomputer.ir/rank-calculator/master-computer-engineering\">https://kunkurcomputer.ir/rank-calculator/master-computer-engineering</a></li><li>Master's 1406 Complete Guide (Set 1277): <a href=\"https://kunkurcomputer.ir/guides/master-computer-engineering-1406\">https://kunkurcomputer.ir/guides/master-computer-engineering-1406</a></li><li>310 Official PDF Booklets &amp; Answer Keys (1384–1405): <a href=\"https://kunkurcomputer.ir/guides/booklets-and-answer-keys\">https://kunkurcomputer.ir/guides/booklets-and-answer-keys</a></li><li>Chapter-by-Chapter Question Bank (6,800+ Solved): <a href=\"https://kunkurcomputer.ir/questions/subjects\">https://kunkurcomputer.ir/questions/subjects</a></li></ul>",
+  "creators": [
+    {
+      "name": "Rostami, Mohammad",
+      "affiliation": "Konkur Computer (kunkurcomputer.ir)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "konkur",
+    "computer engineering",
+    "iran",
+    "open data",
+    "entrance exam",
+    "graduate admissions",
+    "persian"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kunkurcomputer.ir/budget",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/guides/master-computer-engineering-1406",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    }
+  ]
+}
