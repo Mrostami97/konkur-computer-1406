@@ -2,6 +2,10 @@
 
 [![Website](https://img.shields.io/badge/Website-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir)
 [![Dataset](https://img.shields.io/badge/Open%20Data-1389--1405%20CSV-2563eb?style=flat-square)](./data/)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25152419-1682d4?style=flat-square)](https://zenodo.org/records/25152419)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20beff?style=flat-square)](https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?style=flat-square)](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrostami97/konkur-computer-1406/blob/main/notebooks/konkur_1406_analysis.ipynb)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey?style=flat-square)](./LICENSE)
 
 مرجع متن‌باز و داده‌محور برای داوطلبان **کنکور کارشناسی ارشد و دکتری مهندسی کامپیوتر (۱۲۷۷)، فناوری اطلاعات (۱۲۷۶) و علوم کامپیوتر (۱۲۰۹)**، نگهداری‌شده توسط تیم [**کنکور کامپیوتر (kunkurcomputer.ir)**](https://kunkurcomputer.ir).
