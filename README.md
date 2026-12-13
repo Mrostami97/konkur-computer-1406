@@ -1,0 +1,93 @@
+# راهنمای متن‌باز و دیتاست کنکور ارشد و دکتری کامپیوتر ۱۴۰۶
+
+[![Website](https://img.shields.io/badge/Website-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir)
+[![Dataset](https://img.shields.io/badge/Open%20Data-1389--1405%20CSV-2563eb?style=flat-square)](./data/)
+[![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey?style=flat-square)](./LICENSE)
+
+مرجع متن‌باز و داده‌محور برای داوطلبان **کنکور کارشناسی ارشد و دکتری مهندسی کامپیوتر (۱۲۷۷)، فناوری اطلاعات (۱۲۷۶) و علوم کامپیوتر (۱۲۰۹)**، نگهداری‌شده توسط تیم [**کنکور کامپیوتر (kunkurcomputer.ir)**](https://kunkurcomputer.ir).
+
+این مخزن شامل **دیتاست‌های باز تجمیعی (CSV)** از تعداد سؤالات ۱۷ سال دفترچه‌های رسمی سازمان سنجش (۱۳۸۹ تا ۱۴۰۵) و میانهٔ درصد کارنامه‌های پذیرفته‌شدگان در بازه‌های مختلف رتبه است و به ابزارهای تعاملی رایگان در سایت مرجع متصل می‌شود.
+
+---
+
+## فهرست سریع ابزارها و منابع رایگان
+
+| منبع / ابزار | کاربرد | لینک مستقیم |
+|---|---|---|
+| **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶** | جدول ۱۱ درس، ضرایب جدید (۱-۲-۴)، تغییرات و منابع | [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406) |
+| **تغییرات کنکور ارشد ۱۴۰۶ نسبت به ۱۴۰۵** | مقایسهٔ دقیق دروس اضافه‌شده و حذف‌شده در ۱۲۷۷، ۱۲۷۶ و ۱۲۰۹ | [kunkurcomputer.ir/guides/master-exam-changes-1406](https://kunkurcomputer.ir/guides/master-exam-changes-1406) |
+| **تخمین رتبه کنکور ارشد کامپیوتر ۱۴۰۶** | محاسبهٔ میانگین وزنی با ضرایب جدید و مقایسه با ۱٬۹۲۸ کارنامهٔ واقعی | [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) |
+| **بودجه‌بندی تعاملی ۱۳۸۹ تا ۱۴۰۵** | نقشهٔ حرارتی سؤالات هر درس + میانهٔ درصد هر بازهٔ رتبه | [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget) |
+| **آرشیو ۳۱۰ دفترچه و کلید رسمی (۱۳۸۴–۱۴۰۵)** | مشاهده و دانلود مستقیم PDF دفترچه و کلید ارشد و دکتری | [kunkurcomputer.ir/guides/booklets-and-answer-keys](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) |
+| **بانک تست فصل‌به‌فصل (۶٬۸۰۰+ سؤال)** | تفکیک‌شده بر اساس سرفصل ۱۴۰۶ با پاسخ تشریحی و تست رایگان روزانه | [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects) |
+| **راهنمای کنکور دکتری کامپیوتر ۱۴۰۶** | مجموعهٔ ۲۳۵۴، مواد آزمون، رشته‌های مجاز و زمان‌بندی (۱۶ بهمن ۱۴۰۵) | [kunkurcomputer.ir/guides/phd-computer-engineering-1406](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406) |
+| **درس‌نامه‌ها و تمرین‌های حل‌شده** | درس‌نامه و تمرین تشریحی مبحث‌به‌مبحث دروس تخصصی | [kunkurcomputer.ir/lesson-notes](https://kunkurcomputer.ir/lesson-notes) |
+
+---
+
+## ساختار رسمی دروس و ضرایب کنکور ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷)
+
+| بستهٔ امتحانی | دروس رسمی ۱۴۰۶ | ضریب |
+|---|---|---:|
+| **زبان انگلیسی** | زبان عمومی و تخصصی انگلیسی | **۱** |
+| **ریاضیات** | ریاضیات گسسته، آمار و احتمال مهندسی، **جبر خطی (جدید)** | **۲** |
+| **دروس تخصصی** | **مبانی کامپیوتر و برنامه‌سازی (جدید)**، مدارهای منطقی، معماری کامپیوتر، داده‌ساختارها و الگوریتم‌ها، نظریه زبان‌ها و ماشین‌ها، سیستم‌های عامل، هوش مصنوعی | **۴** |
+
+- **دروس حذف‌شده در ۱۲۷۷ نسبت به ۱۴۰۵:** ریاضی عمومی ۱ و ۲، شبکه‌های کامپیوتری، پایگاه داده، الکترونیک دیجیتال، سیگنال‌ها و سیستم‌ها.
+- برای جزئیات کامل [فناوری اطلاعات (۱۲۷۶)](https://kunkurcomputer.ir/guides/master-information-technology-1406) و [علوم کامپیوتر (۱۲۰۹)](https://kunkurcomputer.ir/guides/master-computer-science-1406) فایل [`docs/1406-changes.md`](./docs/1406-changes.md) را ببینید.
+
+---
+
+## خلاصهٔ بودجه‌بندی تاریخی مهندسی کامپیوتر (۱۳۸۹ تا ۱۴۰۵)
+
+داده‌های کامل سال‌به‌سال در فایل [`data/budget-ce-1277-1389-1405.csv`](./data/budget-ce-1277-1389-1405.csv) و نسخهٔ تعاملی در [صفحهٔ بودجه‌بندی کنکور ارشد کامپیوتر](https://kunkurcomputer.ir/budget) قرار دارد:
+
+| درس (مشترک با سرفصل ۱۴۰۶) | تعداد تست در ۱۴۰۵ | مجموع ۱۳۸۹–۱۴۰۵ | حضور در ۱۴۰۶ | منبع کامل |
+|---|---:|---:|---|---|
+| زبان | 25 | 490 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/english-questions-per-year) |
+| داده‌ساختارها و الگوریتم‌ها | 12 | 238 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/data-structures-algorithms-questions-per-year) |
+| هوش مصنوعی | 8 | 145 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/artificial-intelligence-questions-per-year) |
+| مدار منطقی | 7 | 115 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/digital-logic-questions-per-year) |
+| معماری کامپیوتر | 7 | 105 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/computer-architecture-questions-per-year) |
+| سیستم‌های عامل | 7 | 94 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/operating-systems-questions-per-year) |
+| آمار و احتمال مهندسی | 7 | 90 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/statistics-questions-per-year) |
+| ریاضیات گسسته | 6 | 90 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/discrete-math-questions-per-year) |
+| نظریه زبان‌ها و ماشین‌ها | 5 | 87 | بله (۱۴۰۶) | [آمار و تحلیل](https://kunkurcomputer.ir/articles/automata-questions-per-year) |
+| جبر خطی | — | — | **جدید در ۱۴۰۶** | [سرفصل و تست‌ها](https://kunkurcomputer.ir/subjects/linear-algebra) |
+| مبانی کامپیوتر و برنامه‌سازی | — | — | **جدید در ۱۴۰۶** | [سرفصل و تست‌ها](https://kunkurcomputer.ir/subjects/programming-fundamentals) |
+
+---
+
+## دیتاست‌های باز موجود در پوشهٔ `data/`
+
+تمامی فایل‌های CSV این مخزن **فقط آمارهای تجمیعی** هستند (بدون هیچ دادهٔ هویتی یا کارنامهٔ فردی) و با کدگذاری UTF-8 BOM برای باز شدن بدون مشکل در Excel و Python/Pandas آماده شده‌اند:
+
+1. [`data/budget-ce-1277-1389-1405.csv`](./data/budget-ce-1277-1389-1405.csv) — تعداد سؤالات هر درس مهندسی کامپیوتر (۱۲۷۷) در ۱۷ دوره (۱۳۸۹ تا ۱۴۰۵).
+2. [`data/budget-it-1276-1386-1405.csv`](./data/budget-it-1276-1386-1405.csv) — تعداد سؤالات هر درس فناوری اطلاعات (۱۲۷۶) در ۲۰ دوره (۱۳۸۶ تا ۱۴۰۵).
+3. [`data/budget-cs-1209-1386-1405.csv`](./data/budget-cs-1209-1386-1405.csv) — تعداد سؤالات هستهٔ تخصصی علوم کامپیوتر (۱۲۰۹) در ۲۰ دوره (۱۳۸۶ تا ۱۴۰۵).
+4. [`data/rank-medians-1404-1405.csv`](./data/rank-medians-1404-1405.csv) — میانه، چارک اول، چارک سوم و تعداد تست خالص هر بخش در ۵ بازهٔ رتبه (۱–۳۰ تا ۱۰۰۱–۳۰۰۰).
+
+### نمونهٔ استفاده در Python
+
+```python
+import pandas as pd
+
+df = pd.read_csv("data/budget-ce-1277-1389-1405.csv")
+print(df[df["in_1406"] == "yes"][["subject", "1405", "total"]])
+```
+
+---
+
+## مستندات تکمیلی
+
+- [مقایسهٔ تغییرات کنکور ۱۴۰۶ در سه مجموعهٔ ۱۲۷۷، ۱۲۷۶ و ۱۲۰۹](./docs/1406-changes.md)
+- [نقشهٔ راه مطالعه و لینک مستقیم هر ۱۱ درس](./docs/study-roadmap-1406.md)
+- [راهنمای سریع کنکور دکتری کامپیوتر ۱۴۰۶ (۱۶ بهمن ۱۴۰۵)](./docs/phd-1406-guide.md)
+
+---
+
+## استناد، منبع و مجوز
+
+- منبع داده‌ها و سیاست حقوقی انتشار: [سیاست منبع و حق نشر کنکور کامپیوتر](https://kunkurcomputer.ir/source-policy)
+- استفاده، تحلیل و بازنشر داده‌های تجمیعی CSV با ذکر منبع و لینک به **`https://kunkurcomputer.ir/budget`** تحت مجوز **CC BY 4.0** آزاد است.
+- کانال رسمی اطلاع‌رسانی و جزوه‌ها: [@kunkurcomputer](https://t.me/kunkurcomputer)
