@@ -1,0 +1,13 @@
+site_name: "Konkur Computer 1406 Open Dataset & Exam Guide"
+site_description: "Open CC BY 4.0 17-year question budget dataset, rank-band medians, and 1406 Master's & PhD Computer Engineering exam documentation by Konkur Computer (kunkurcomputer.ir)."
+site_url: https://konkur-computer-1406.readthedocs.io/
+repo_url: https://github.com/Mrostami97/konkur-computer-1406
+repo_name: Mrostami97/konkur-computer-1406
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Overview & Live Tools: index.md
+  - 1406 Exam Changes (Set 1277): 1406-changes.md
+  - Study Roadmap 1406: study-roadmap-1406.md
+  - PhD Computer Engineering 1406 (Set 2354): phd-1406-guide.md
