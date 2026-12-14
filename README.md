@@ -6,6 +6,8 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20beff?style=flat-square)](https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?style=flat-square)](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrostami97/konkur-computer-1406/blob/main/notebooks/konkur_1406_analysis.ipynb)
+[![PyPI](https://img.shields.io/badge/PyPI-konkur--computer--rank--1406-3775a9?style=flat-square)](https://pypi.org/project/konkur-computer-rank-1406/)
+[![Aparat](https://img.shields.io/badge/Aparat-16%20Free%20Lectures-ed145b?style=flat-square)](https://www.aparat.com/kunkurcomputer)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey?style=flat-square)](./LICENSE)
 
 مرجع متن‌باز و داده‌محور برای داوطلبان **کنکور کارشناسی ارشد و دکتری مهندسی کامپیوتر (۱۲۷۷)، فناوری اطلاعات (۱۲۷۶) و علوم کامپیوتر (۱۲۰۹)**، نگهداری‌شده توسط تیم [**کنکور کامپیوتر (kunkurcomputer.ir)**](https://kunkurcomputer.ir).
@@ -25,6 +27,8 @@
 | **آرشیو ۳۱۰ دفترچه و کلید رسمی (۱۳۸۴–۱۴۰۵)** | مشاهده و دانلود مستقیم PDF دفترچه و کلید ارشد و دکتری | [kunkurcomputer.ir/guides/booklets-and-answer-keys](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) |
 | **بانک تست فصل‌به‌فصل (۶٬۸۰۰+ سؤال)** | تفکیک‌شده بر اساس سرفصل ۱۴۰۶ با پاسخ تشریحی و تست رایگان روزانه | [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects) |
 | **راهنمای کنکور دکتری کامپیوتر ۱۴۰۶** | مجموعهٔ ۲۳۵۴، مواد آزمون، رشته‌های مجاز و زمان‌بندی (۱۶ بهمن ۱۴۰۵) | [kunkurcomputer.ir/guides/phd-computer-engineering-1406](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406) |
+| **منابع کنکور ارشد کامپیوتر ۱۴۰۶** | مقایسهٔ کتاب مرجع دانشگاهی و جزوه برای هر ۱۱ درس کد ۱۲۷۷ | [kunkurcomputer.ir/articles/master-computer-references-1406](https://kunkurcomputer.ir/articles/master-computer-references-1406) |
+| **ویدیوهای آموزشی رایگان ۱۴۰۶** | جلسات نمونه رایگان دوره‌های ساختمان داده، الگوریتم و نظریهٔ زبان‌ها | [kunkurcomputer.ir/free-videos](https://kunkurcomputer.ir/free-videos) · [آپارات](https://www.aparat.com/kunkurcomputer) |
 | **درس‌نامه‌ها و تمرین‌های حل‌شده** | درس‌نامه و تمرین تشریحی مبحث‌به‌مبحث دروس تخصصی | [kunkurcomputer.ir/lesson-notes](https://kunkurcomputer.ir/lesson-notes) |
 
 ---
