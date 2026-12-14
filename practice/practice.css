@@ -1,0 +1,146 @@
+@font-face {
+  font-family: Vazirmatn;
+  src: url("Vazirmatn-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --ink: #102843;
+  --quiet: #4a6379;
+  --line: #d7e3e9;
+  --teal: #07695e;
+  --paper: #fff;
+  color: var(--ink);
+  background: #f3f7fa;
+  font: 100%/1.9 Vazirmatn,Tahoma,sans-serif;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, p { margin: 0 }
+main { width: min(940px,94%); margin: 0 auto }
+a { color: var(--teal); text-underline-offset: .26em }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #287bd3; outline-offset: 3px }
+nav, .intro, .controls, .years, .tools, .options, .row, .answers, .numbers, label {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+}
+nav, .intro, .controls, .options, .row { justify-content: space-between }
+nav { padding: 18px 4px; font-size: .88rem; color: var(--quiet) }
+nav a { font-weight: 750; text-decoration: none }
+nav a:hover { text-decoration: underline }
+.intro {
+  position: relative; isolation: isolate; overflow: hidden;
+  border-radius: 26px; padding: 34px 40px; gap: 2rem;
+  color: #e6f4f8; background: linear-gradient(112deg, #0b5059, #113451 50%, #0c253f);
+  box-shadow: 0 12px 24px #082b4812;
+}
+.intro a { color: #fff; font-weight: 750 }
+.intro :focus-visible { outline-color: #ffcd7b }
+.intro p { max-width: 580px; line-height: 2 }
+.eyebrow { color: #89eed3; font-weight: 650; font-size: .94rem }
+h1 { font-size: clamp(1.62rem,4vw,2.4rem); line-height: 1.5; font-weight: 900; margin: .25rem 0 .6rem; color: white }
+.metric {
+  width: 154px; height: 154px; flex-shrink: 0; position: relative;
+  display: grid; place-content: center; text-align: center;
+  font-size: .86rem; line-height: 1.4;
+  border: 2px solid #74dfc2; border-radius: 50%; background: #0e3949;
+  box-shadow: 0 0 0 8px #7cead414, 0 0 0 24px #7cead40c, 0 0 0 51px #7cead409, 0 0 0 90px #7cead406;
+}
+.metric::before {
+  content: ""; position: absolute; inset: 5px;
+  border: 2px dotted #e8c58884; border-radius: inherit;
+}
+.metric strong { font-weight: 900; font-size: 3.1rem; color: #ffda92 }
+.controls { margin-top: 24px; flex-wrap: wrap }
+button, .answers a {
+  font: inherit; font-size: .93rem; font-weight: 650; color: var(--ink);
+  background: #fff; border: 1px solid var(--line); cursor: pointer;
+  min-height: 44px; padding: 6px 16px; border-radius: 12px;
+  touch-action: manipulation;
+}
+.years { background: #e3ebf2; border-radius: 15px; padding: 4px; gap: 3px }
+.years button { border-color: transparent; background: none; flex: 1; white-space: nowrap }
+.years [aria-pressed=true] { color: white; background: var(--ink); box-shadow: 0 3px 6px #10284323 }
+.tools button, .answers a { color: var(--teal) }
+.progress, .subject, #empty, noscript p {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+  padding: 20px 24px; margin-top: 14px; box-shadow: 0 3px 8px #0f2c4504;
+}
+.progress { margin-bottom: 24px }
+.stats { font-weight: 800; white-space: pre-wrap }
+.meter { display: flex; background: #e3ebf2; height: 8px; border-radius: 9px; overflow: hidden; margin: .6rem 0 }
+.meter i:first-child { background: #0f8b78 }
+.meter i:last-child { background: #ecaa31 }
+.options { font-size: .93rem; flex-wrap: wrap; gap: .25rem }
+.options b { color: var(--teal) }
+.options em { font-style: normal; font-weight: 750; color: #8d4a0b }
+label { cursor: pointer; min-height: 44px; font-weight: 700; gap: .45rem }
+input { accent-color: var(--teal); width: 19px; height: 19px; margin: 0 }
+.storage { font-size: .84rem; color: var(--quiet) }
+.row { flex-wrap: wrap }
+h2 { font-size: 1.2rem; line-height: 1.65; font-weight: 850 }
+.name p { font-size: .9rem; color: var(--quiet) }
+.name p span { padding: 0 .28rem }
+.answers a {
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; gap: .55rem;
+}
+.answers span { font: 1.18em system-ui,sans-serif }
+.answers a.chosen { color: white; background: var(--teal); border-color: var(--teal) }
+.numbers { flex-wrap: wrap; margin-top: 16px; gap: 8px }
+.numbers button {
+  position: relative; background: #f6f9fc;
+  width: 46px; height: 46px; padding: 0; font-size: 1.03rem;
+}
+.numbers [data-state="1"] { color: #055749; border-color: #7bc8b2; background: #ddf6ee }
+.numbers [data-state="2"] { color: #7a4009; border-color: #e8b44e; background: #fff1cc }
+.numbers [data-state="1"]::after, .numbers [data-state="2"]::after {
+  content: "✓"; position: absolute; left: 5px; top: 2px; line-height: 1.2; font-size: .75rem;
+}
+.numbers [data-state="2"]::after { content: "!" }
+@media (hover: hover) {
+  button:hover, .answers a:hover { border-color: #00786a; box-shadow: 0 0 0 1px #00786a }
+}
+footer { margin: 36px auto 44px; padding: 0 8px; font-size: .94rem; color: var(--quiet) }
+footer h2 { color: var(--ink) }
+footer p { margin: 10px 0 }
+@media (max-width: 680px) {
+  main { width: calc(100% - 24px) }
+  nav { padding: 14px 0; font-size: .78rem; flex-wrap: wrap }
+  .intro { padding: 24px 18px; border-radius: 20px; display: block; font-size: .95rem }
+  .intro .eyebrow { font-size: .86rem }
+  .metric {
+    display: flex; align-items: center; justify-content: center; gap: .4rem;
+    width: fit-content; height: auto; margin-top: 16px;
+    padding: 5px 14px; border-radius: 20px; border: 1px solid #74dfc270; box-shadow: none;
+  }
+  .metric strong { font-size: 1.2rem }
+  .metric::before { display: none }
+  .controls { margin-top: 16px }
+  .years, .tools, .answers { width: 100% }
+  .tools button, .answers a { flex: 1 }
+  .progress, .subject, #empty, noscript p { padding: 16px }
+  .progress { margin-bottom: 16px }
+  .stats { font-size: .9rem; white-space: normal }
+  .numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 7px }
+  .numbers button { width: 100% }
+  button, .answers a { padding-inline: 8px }
+  footer { margin-top: 24px }
+}
+.paper-key { display: none }
+@page { size: A4; margin: 12mm }
+@media print {
+  :root { background: #fff; font-size: 10pt }
+  main { width: 100% }
+  nav, .metric, .intro p, .controls, .options, .meter, .storage, .answers a:not(.chosen), footer { display: none }
+  .answers a.chosen { min-height: 0; padding: 0; border: 0; color: #075952; background: none; text-decoration: underline }
+  .paper-key { display: block; font-size: 9pt }
+  .intro, .progress, .subject { background: transparent; padding: 0; border: none; box-shadow: none; margin: 0 }
+  h1 { font-size: 16pt; color: black }
+  .subject { break-inside: avoid; border-top: 1px solid #aaa; border-radius: 0; padding: 5pt 0 }
+  .name { display: flex; align-items: baseline; gap: 8pt }
+  .numbers { display: flex; gap: 3pt; margin-top: 4pt }
+  .numbers button { width: 25pt; height: 23pt; min-height: auto; border: 1px solid #777; border-radius: 4pt; font-size: 9pt }
+}

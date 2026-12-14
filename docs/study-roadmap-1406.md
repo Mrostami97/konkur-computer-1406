@@ -16,6 +16,16 @@
 | سیستم‌های عامل | تخصصی (۴) | [سرفصل سیستم‌عامل](https://kunkurcomputer.ir/subjects/operating-systems) | [بانک تست سیستم‌عامل](https://kunkurcomputer.ir/questions/subjects/operating-systems) |
 | هوش مصنوعی | تخصصی (۴) | [سرفصل هوش مصنوعی](https://kunkurcomputer.ir/subjects/artificial-intelligence) | [بانک تست هوش مصنوعی](https://kunkurcomputer.ir/questions/subjects/artificial-intelligence) |
 
+## یک نمونهٔ تمرین با دو دفترچه
+
+۱. از [برگهٔ تمرین ۱۴۰۴ و ۱۴۰۵](https://mrostami97.github.io/konkur-computer-1406/practice/#data-structures-algorithms) شروع کنید. در هر دو دفترچه، سؤال‌های ۵۶ تا ۶۷ به ساختمان داده و الگوریتم اختصاص دارند.
+
+۲. ابتدا این دوازده سؤال را در دفترچهٔ ۱۴۰۴ حل کنید. برای هر پاسخ اشتباه یا حدسی، قبل از خواندن [حل تشریحی ۱۴۰۴](https://kunkurcomputer.ir/articles/konkur-1404-data-structures-algorithms-solutions) بنویسید دقیقاً کجای استدلالتان مبهم است. شمارهٔ همان سؤال را برای مرور علامت بزنید.
+
+۳. پس از مرور، همین بخش از دفترچهٔ ۱۴۰۵ را حل کنید و با [پاسخ تشریحی ۱۴۰۵](https://kunkurcomputer.ir/articles/konkur-1405-data-structures-algorithms-solutions) بسنجید. دو سال را از نظر نوع اشتباه‌ها مقایسه کنید. ترتیب و تعداد سؤال‌های سال‌های قبل الزاماً در آزمون ۱۴۰۶ تکرار نمی‌شود.
+
+## منابع تکمیلی
+
 - [تقویم ثبت‌نام و برگزاری کنکور ۱۴۰۶](https://kunkurcomputer.ir/guides/registration-calendar-1406)
 - [تمرین رایگان روزانه (بدون نیاز به ثبت‌نام)](https://kunkurcomputer.ir/daily)
 - [جدول رتبه‌های قبولی دانشگاه‌ها و گرایش‌ها](https://kunkurcomputer.ir/articles/master-computer-admitted-ranks-full-table)
