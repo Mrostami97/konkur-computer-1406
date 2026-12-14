@@ -7,6 +7,7 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?style=flat-square)](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrostami97/konkur-computer-1406/blob/main/notebooks/konkur_1406_analysis.ipynb)
 [![PyPI](https://img.shields.io/badge/PyPI-konkur--computer--rank--1406-3775a9?style=flat-square)](https://pypi.org/project/konkur-computer-rank-1406/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40kunkurcomputer-ff0000?style=flat-square)](https://www.youtube.com/@kunkurcomputer)
 [![Aparat](https://img.shields.io/badge/Aparat-16%20Free%20Lectures-ed145b?style=flat-square)](https://www.aparat.com/kunkurcomputer)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey?style=flat-square)](./LICENSE)
 
@@ -28,7 +29,7 @@
 | **بانک تست فصل‌به‌فصل (۶٬۸۰۰+ سؤال)** | تفکیک‌شده بر اساس سرفصل ۱۴۰۶ با پاسخ تشریحی و تست رایگان روزانه | [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects) |
 | **راهنمای کنکور دکتری کامپیوتر ۱۴۰۶** | مجموعهٔ ۲۳۵۴، مواد آزمون، رشته‌های مجاز و زمان‌بندی (۱۶ بهمن ۱۴۰۵) | [kunkurcomputer.ir/guides/phd-computer-engineering-1406](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406) |
 | **منابع کنکور ارشد کامپیوتر ۱۴۰۶** | مقایسهٔ کتاب مرجع دانشگاهی و جزوه برای هر ۱۱ درس کد ۱۲۷۷ | [kunkurcomputer.ir/articles/master-computer-references-1406](https://kunkurcomputer.ir/articles/master-computer-references-1406) |
-| **ویدیوهای آموزشی رایگان ۱۴۰۶** | جلسات نمونه رایگان دوره‌های ساختمان داده، الگوریتم و نظریهٔ زبان‌ها | [kunkurcomputer.ir/free-videos](https://kunkurcomputer.ir/free-videos) · [آپارات](https://www.aparat.com/kunkurcomputer) |
+| **ویدیوهای آموزشی رایگان ۱۴۰۶** | جلسات نمونه رایگان دوره‌های ساختمان داده، الگوریتم و نظریهٔ زبان‌ها | [kunkurcomputer.ir/free-videos](https://kunkurcomputer.ir/free-videos) · [آپارات](https://www.aparat.com/kunkurcomputer) · [یوتیوب](https://www.youtube.com/@kunkurcomputer) |
 | **درس‌نامه‌ها و تمرین‌های حل‌شده** | درس‌نامه و تمرین تشریحی مبحث‌به‌مبحث دروس تخصصی | [kunkurcomputer.ir/lesson-notes](https://kunkurcomputer.ir/lesson-notes) |
 
 ---

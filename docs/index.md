@@ -10,7 +10,7 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 - [**Archive of 310 Official PDF Booklets & Answer Keys (1384–1405)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) — Direct free PDF downloads for Master's and PhD cycles.
 - [**Chapter-by-Chapter Question Bank (6,800+ Questions)**](https://kunkurcomputer.ir/questions/subjects) — Classified by 1406 syllabus topics with explanations.
 - [**1406 Master's References & Textbook Matrix (Set 1277 & 1276)**](https://kunkurcomputer.ir/articles/master-computer-references-1406) — Subject-by-subject comparison of university textbooks vs exam prep notes for all 11 subjects.
-- [**Free Video Lectures (DSA & Automata Theory 1406)**](https://kunkurcomputer.ir/free-videos) — Free preview sessions from the 1406 courses (also published on [Aparat](https://www.aparat.com/kunkurcomputer)).
+- [**Free Video Lectures (DSA & Automata Theory 1406)**](https://kunkurcomputer.ir/free-videos) — Free preview sessions from the 1406 courses (also published on [Aparat](https://www.aparat.com/kunkurcomputer) and [YouTube](https://www.youtube.com/@kunkurcomputer)).
 - [**PhD Computer Engineering 1406 Guide (Set 2354)**](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406) — Exam subjects, eligible backgrounds, 50/50 admission rules, and 16 Bahman 1405 schedule.
 
 ## Open Data Mirrors & Permanent DOIs
@@ -23,6 +23,7 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 - **Google Colab Runnable Analysis Notebook:** [Open in Colab](https://colab.research.google.com/github/Mrostami97/konkur-computer-1406/blob/main/notebooks/konkur_1406_analysis.ipynb)
 - **npm Package (`konkur-computer-rank-1406`):** [https://www.npmjs.com/package/konkur-computer-rank-1406](https://www.npmjs.com/package/konkur-computer-rank-1406)
 - **PyPI Package (`konkur-computer-rank-1406`):** [https://pypi.org/project/konkur-computer-rank-1406/](https://pypi.org/project/konkur-computer-rank-1406/)
+- **Official YouTube Brand Channel (`@kunkurcomputer`):** [https://www.youtube.com/@kunkurcomputer](https://www.youtube.com/@kunkurcomputer)
 - **Official Aparat Channel (16 Free Persian Lectures):** [https://www.aparat.com/kunkurcomputer](https://www.aparat.com/kunkurcomputer)
 
 ## CSV Files Included (CC BY 4.0)
