@@ -1,30 +1,31 @@
 # Konkur Computer 1406 — Open Dataset & Documentation
 
-Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's Computer Engineering (Set 1277)**, **Information Technology (Set 1276)**, **Computer Science (Set 1209)**, and **PhD Computer Engineering (Set 2354)** entrance exams, maintained by [**Konkur Computer (kunkurcomputer.ir)**](https://kunkurcomputer.ir).
+Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's Computer Engineering (Set 1277)**, **Information Technology (Set 1276)**, **Computer Science (Set 1209)**, and **PhD Computer Engineering (Sets 2354, 2358, 2247)** entrance exams, maintained by [**Konkur Computer (kunkurcomputer.ir)**](https://kunkurcomputer.ir).
 
-## Interactive Tools & Official References
+## Interactive Tools & Official Flagship Hubs
 
 - [**1406 Master's Computer Engineering Complete Guide**](https://kunkurcomputer.ir/guides/master-computer-engineering-1406) — Official 11 subjects, unified 1-2-4 coefficients, and study roadmap.
+- [**1,982 Verified Scorecards Hub (1400–1405)**](https://kunkurcomputer.ir/report-cards) — Rank-band median percentages for 1404 & 1405 plus 28 university-program admission rank ranges.
+- [**Free 1406 Rank Estimator (Zero Login)**](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) — Client-side weighted-average & rank-band estimation calibrated on 1,982 real scorecards.
 - [**17-Year Question Budget Heatmap (1389–1405)**](https://kunkurcomputer.ir/budget) — Interactive subject counts and rank-band median percentages.
-- [**Free 1406 Rank Estimator (1,928 Real Scorecards)**](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) — Zero-PII client-side weighted-average & rank-band estimation.
-- [**Archive of 310 Official PDF Booklets & Answer Keys (1384–1405)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) — Direct free PDF downloads for Master's and PhD cycles.
-- [**Chapter-by-Chapter Question Bank (6,800+ Questions)**](https://kunkurcomputer.ir/questions/subjects) — Classified by 1406 syllabus topics with explanations.
-- [**1406 Master's References & Textbook Matrix (Set 1277 & 1276)**](https://kunkurcomputer.ir/articles/master-computer-references-1406) — Subject-by-subject comparison of university textbooks vs exam prep notes for all 11 subjects.
-- [**Free Video Lectures (DSA & Automata Theory 1406)**](https://kunkurcomputer.ir/free-videos) — Free preview sessions from the 1406 courses (also published on [Aparat](https://www.aparat.com/kunkurcomputer) and [YouTube](https://www.youtube.com/@kunkurcomputer)).
-- [**PhD Computer Engineering 1406 Guide (Set 2354)**](https://kunkurcomputer.ir/guides/phd-computer-engineering-1406) — Exam subjects, eligible backgrounds, 50/50 admission rules, and 16 Bahman 1405 schedule.
+- [**685 Official Program Codes & 6,890 Capacities Finder**](https://kunkurcomputer.ir/programs) — Filter every state, night, Pardis, virtual, non-profit, and Payam Noor program.
+- [**Free 120-Word Konkur English Vocab & SRS Flashcards**](https://kunkurcomputer.ir/english-vocab) — Zero-login spaced-repetition flashcards and 10-question practice quiz.
+- [**PhD Computer Engineering 1406 Hub (16 Bahman 1405)**](https://kunkurcomputer.ir/phd) — Official `1-5-5` written & `50/50` interview simulator (GMAT removed) + 177 past PhD PDFs.
+- [**Archive of 310 Official PDF Booklets & Answer Keys (1384–1405)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) — Direct free PDF downloads with 1406 syllabus mapping table.
+- [**Chapter-by-Chapter Question Bank (8,123 Solved Questions)**](https://kunkurcomputer.ir/questions/subjects) — Classified across 137 syllabus topics with step-by-step explanations.
+- [**Master 1406 Comprehensive FAQ Hub**](https://kunkurcomputer.ir/guides/master-computer-faq-1406) — Evidence-backed answers on rules, quotas, disqualification, GPA entry, and mock exams.
+- [**Free Video Lectures (DSA & Automata Theory 1406)**](https://kunkurcomputer.ir/free-videos) — Free preview sessions (also on [YouTube `@kunkurcomputer`](https://www.youtube.com/@kunkurcomputer) and [Aparat](https://www.aparat.com/kunkurcomputer)).
 
-## Open Data Mirrors & Permanent DOIs
+## Companion Open-Source Repositories & Permanent DOIs
 
+- **685 Official Capacities & 28 Admission Ranks CSV Repo:** [github.com/Mrostami97/iran-cs-admissions-1405-open-data](https://github.com/Mrostami97/iran-cs-admissions-1405-open-data) ([Pages](https://mrostami97.github.io/iran-cs-admissions-1405-open-data/))
+- **120 Konkur English Vocab & Anki `.tsv` Deck Repo:** [github.com/Mrostami97/konkur-computer-english-vocab-1406](https://github.com/Mrostami97/konkur-computer-english-vocab-1406) ([Pages](https://mrostami97.github.io/konkur-computer-english-vocab-1406/))
+- **PhD 1406 Official 1-5-5 & Interview Calculator Repo:** [github.com/Mrostami97/iran-cs-phd-1406-calculator](https://github.com/Mrostami97/iran-cs-phd-1406-calculator) ([Pages](https://mrostami97.github.io/iran-cs-phd-1406-calculator/))
 - **CERN Zenodo Dataset DOI (CC BY 4.0):** [https://zenodo.org/records/25152419](https://zenodo.org/records/25152419)
 - **CERN Zenodo Calculator Software DOI (MIT):** [https://zenodo.org/records/25152427](https://zenodo.org/records/25152427)
 - **Kaggle Public Dataset:** [https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405](https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405)
-- **Hugging Face Dataset:** [https://huggingface.co/datasets/error1997/konkur-computer-1406-budget](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget)
-- **Hugging Face Interactive Calculator Space:** [https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator](https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator)
-- **Google Colab Runnable Analysis Notebook:** [Open in Colab](https://colab.research.google.com/github/Mrostami97/konkur-computer-1406/blob/main/notebooks/konkur_1406_analysis.ipynb)
-- **npm Package (`konkur-computer-rank-1406`):** [https://www.npmjs.com/package/konkur-computer-rank-1406](https://www.npmjs.com/package/konkur-computer-rank-1406)
-- **PyPI Package (`konkur-computer-rank-1406`):** [https://pypi.org/project/konkur-computer-rank-1406/](https://pypi.org/project/konkur-computer-rank-1406/)
-- **Official YouTube Brand Channel (`@kunkurcomputer`):** [https://www.youtube.com/@kunkurcomputer](https://www.youtube.com/@kunkurcomputer)
-- **Official Aparat Channel (16 Free Persian Lectures):** [https://www.aparat.com/kunkurcomputer](https://www.aparat.com/kunkurcomputer)
+- **Hugging Face Dataset & Calculator Space:** [Dataset](https://huggingface.co/datasets/error1997/konkur-computer-1406-budget) · [Interactive Space](https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator)
+- **npm & PyPI Packages (`konkur-computer-rank-1406`):** [npm](https://www.npmjs.com/package/konkur-computer-rank-1406) · [PyPI](https://pypi.org/project/konkur-computer-rank-1406/)
 
 ## CSV Files Included (CC BY 4.0)
 
