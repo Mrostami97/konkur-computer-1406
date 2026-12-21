@@ -8,6 +8,7 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 - [**1,982 Verified Scorecards Hub (1400–1405)**](https://kunkurcomputer.ir/report-cards) — Rank-band median percentages for 1404 & 1405 plus 28 university-program admission rank ranges.
 - [**Free 1406 Rank Estimator (Zero Login)**](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) — Client-side weighted-average & rank-band estimation calibrated on 1,982 real scorecards.
 - [**Negative-Marking Percent, Net Target & Exam Pacing Calculator**](https://kunkurcomputer.ir/percent-calculator) — 1/3 negative marking, 1406 Master's (`1-2-4`) & PhD (`1-5-5`) weighted averages, reverse net-question planner, and minute-by-minute exam clock.
+- [**Interactive 1406 Study Planner & Live Countdown (Zero Login)**](https://kunkurcomputer.ir/study-planner) — Dynamic countdown to 16 Ordibehesht 1406 (Master's) and 16 Bahman 1405 (PhD) with coefficient-weighted weekly hour allocation and printable PDF export.
 - [**17-Year Question Budget Heatmap (1389–1405)**](https://kunkurcomputer.ir/budget) — Interactive subject counts and rank-band median percentages.
 - [**685 Official Program Codes & 6,890 Capacities Finder**](https://kunkurcomputer.ir/programs) — Filter every state, night, Pardis, virtual, non-profit, and Payam Noor program.
 - [**Free 120-Word Konkur English Vocab & SRS Flashcards**](https://kunkurcomputer.ir/english-vocab) — Zero-login spaced-repetition flashcards and 10-question practice quiz.
