@@ -27,7 +27,11 @@
 |---|---|---|
 | **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶** | جدول ۱۱ درس، ضرایب جدید (۱-۲-۴)، تغییرات و منابع | [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406) |
 | **تغییرات کنکور ارشد ۱۴۰۶ نسبت به ۱۴۰۵** | مقایسهٔ دقیق دروس اضافه‌شده و حذف‌شده در ۱۲۷۷، ۱۲۷۶ و ۱۲۰۹ | [kunkurcomputer.ir/guides/master-exam-changes-1406](https://kunkurcomputer.ir/guides/master-exam-changes-1406) |
-| **تخمین رتبه کنکور ارشد کامپیوتر ۱۴۰۶** | محاسبهٔ میانگین وزنی با ضرایب جدید و مقایسه با ۱٬۹۲۸ کارنامهٔ واقعی | [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) |
+| **تخمین رتبه کنکور ارشد کامپیوتر ۱۴۰۶** | محاسبهٔ میانگین وزنی با ضرایب جدید و مقایسه با ۱٬۹۸۲ کارنامهٔ واقعی | [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) |
+| **شبیه‌ساز انتخاب رشته ارشد کامپیوتر ۱۴۰۶** | تفکیک خوش‌بینانه، منطقی و مطمئن از روی ۲۸ رشته‌محل واقعی و ۶۸۵ کد رسمی | [kunkurcomputer.ir/selection-simulator](https://kunkurcomputer.ir/selection-simulator) |
+| **محاسبه‌گر اثر ۲۰٪ معدل و تراز ۱-۲-۴** | جبران معدل پایین با تست خالص و مقایسهٔ دو کارنامهٔ آزمایشی | [kunkurcomputer.ir/gpa-calculator](https://kunkurcomputer.ir/gpa-calculator) |
+| **راهنمای دانشگاه‌های ارشد کامپیوتر ۱۴۰۶** | مقایسهٔ ۲۶ دانشگاه دولتی، شریف، تهران، امیرکبیر، آزاد و پردیس | [kunkurcomputer.ir/universities](https://kunkurcomputer.ir/universities) |
+| **برنامهٔ ۴۵ روز طلایی دکتری ۱۴۰۶ (تا ۱۶ بهمن)** | نقشهٔ ۶ هفته‌ای ضرایب ۱-۵-۵ بدون GMAT برای ۲۳۵۴، ۲۳۵۸ و ۲۲۴۷ | [kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405](https://kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405) |
 | **بودجه‌بندی تعاملی ۱۳۸۹ تا ۱۴۰۵** | نقشهٔ حرارتی سؤالات هر درس + میانهٔ درصد هر بازهٔ رتبه | [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget) |
 | **آرشیو ۳۱۰ دفترچه و کلید رسمی (۱۳۸۴–۱۴۰۵)** | مشاهده و دانلود مستقیم PDF دفترچه و کلید ارشد و دکتری | [kunkurcomputer.ir/guides/booklets-and-answer-keys](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) |
 | **بانک تست فصل‌به‌فصل (۶٬۸۰۰+ سؤال)** | تفکیک‌شده بر اساس سرفصل ۱۴۰۶ با پاسخ تشریحی و تست رایگان روزانه | [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects) |
