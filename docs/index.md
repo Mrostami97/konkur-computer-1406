@@ -19,6 +19,9 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 - [**Archive of 310 Official PDF Booklets & Answer Keys (1384–1405)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys) — Direct free PDF downloads with 1406 syllabus mapping table.
 - [**Chapter-by-Chapter Question Bank (8,123 Solved Questions)**](https://kunkurcomputer.ir/questions/subjects) — Classified across 137 syllabus topics with step-by-step explanations.
 - [**Master 1406 Comprehensive FAQ Hub**](https://kunkurcomputer.ir/guides/master-computer-faq-1406) — Evidence-backed answers on rules, quotas, disqualification, GPA entry, and mock exams.
+- [**137 High-Frequency Syllabus Topics Hub (1389–1405)**](https://kunkurcomputer.ir/topics) — Single-page index of all 137 high-frequency Master's & PhD CS topics sorted by 17-year question count, 5-year share, and solved practice links.
+- [**Iran CS/CE Apply Admissions Dataset & Explorer (1,136 Decisions)**](https://kunkurcomputer.ir/apply) — Anonymized statistics on 1,136 PhD & Master's admissions decisions across 50 universities, 12 fee-waiver programs, and Cold Email / SOP templates.
+- [**360° Iranian Computer Engineering & CS Students Hub**](https://kunkurcomputer.ir/students) — Official 140-unit B.Sc. curriculum flowcharts ([`/curriculum`](https://kunkurcomputer.ir/curriculum)), Brilliant Talents ([`/brilliant-talents`](https://kunkurcomputer.ir/brilliant-talents)), WES/ECTS GPA converter ([`/gpa-convert`](https://kunkurcomputer.ir/gpa-convert)), and browser CS tools ([`/cs-tools`](https://kunkurcomputer.ir/cs-tools)).
 - [**Free Video Lectures (DSA & Automata Theory 1406)**](https://kunkurcomputer.ir/free-videos) — Free preview sessions (also on [YouTube `@kunkurcomputer`](https://www.youtube.com/@kunkurcomputer) and [Aparat](https://www.aparat.com/kunkurcomputer)).
 
 ## Companion Open-Source Repositories & Permanent DOIs
@@ -41,3 +44,4 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 | `budget-it-1276-1386-1405.csv` | Information Technology (Set 1276), 20 years | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/budget-it-1276-1386-1405.csv) |
 | `budget-cs-1209-1386-1405.csv` | Computer Science (Set 1209), 20 years | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/budget-cs-1209-1386-1405.csv) |
 | `rank-medians-1404-1405.csv` | Zero-PII rank-band medians & quartiles | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/rank-medians-1404-1405.csv) |
+| `apply-top50-universities-summary.csv` | Zero-PII aggregate Apply outcomes across top 50 universities (`1,136` decisions) | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/apply-top50-universities-summary.csv) |
