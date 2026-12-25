@@ -25,6 +25,10 @@
 
 | منبع / ابزار | کاربرد | لینک مستقیم |
 |---|---|---|
+| **مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (شروع رایگان)** | دروس ۱-۲-۴، تست و فیلم رایگان، سپس خرید تک‌درس با حداقل هزینه | [kunkurcomputer.ir](https://kunkurcomputer.ir/) |
+| **نقشهٔ ۱۳۷ مبحث پرتکرار کنکور کامپیوتر ۱۴۰۶** | تعداد تست هر مبحث، جدول ۲۰ مبحث پرتست‌ترین و تمرین مستقیم | [kunkurcomputer.ir/topics](https://kunkurcomputer.ir/topics) |
+| **بانک آمار واقعی اپلای کامپیوتر (۱٬۱۳۶ تصمیم)** | ۱۷۲ پروفایل ناشناس، نرخ فاند ۵۰ دانشگاه، Fee Waiver و قالب Cold Email | [kunkurcomputer.ir/apply](https://kunkurcomputer.ir/apply) |
+| **مرجع جامع دانشجویان کامپیوتر (چارت و ابزارها)** | چارت ۶ مسیر، گراف پیش‌نیاز، مبدل GPA 4.0، استعداد درخشان و جعبه ابزار فنی | [kunkurcomputer.ir/students](https://kunkurcomputer.ir/students) |
 | **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶** | جدول ۱۱ درس، ضرایب جدید (۱-۲-۴)، تغییرات و منابع | [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406) |
 | **تغییرات کنکور ارشد ۱۴۰۶ نسبت به ۱۴۰۵** | مقایسهٔ دقیق دروس اضافه‌شده و حذف‌شده در ۱۲۷۷، ۱۲۷۶ و ۱۲۰۹ | [kunkurcomputer.ir/guides/master-exam-changes-1406](https://kunkurcomputer.ir/guides/master-exam-changes-1406) |
 | **تخمین رتبه کنکور ارشد کامپیوتر ۱۴۰۶** | محاسبهٔ میانگین وزنی با ضرایب جدید و مقایسه با ۱٬۹۸۲ کارنامهٔ واقعی | [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering) |
@@ -85,6 +89,7 @@
 2. [`data/budget-it-1276-1386-1405.csv`](./data/budget-it-1276-1386-1405.csv) — تعداد سؤالات هر درس فناوری اطلاعات (۱۲۷۶) در ۲۰ دوره (۱۳۸۶ تا ۱۴۰۵).
 3. [`data/budget-cs-1209-1386-1405.csv`](./data/budget-cs-1209-1386-1405.csv) — تعداد سؤالات هستهٔ تخصصی علوم کامپیوتر (۱۲۰۹) در ۲۰ دوره (۱۳۸۶ تا ۱۴۰۵).
 4. [`data/rank-medians-1404-1405.csv`](./data/rank-medians-1404-1405.csv) — میانه، چارک اول، چارک سوم و تعداد تست خالص هر بخش در ۵ بازهٔ رتبه (۱–۳۰ تا ۱۰۰۱–۳۰۰۰).
+5. [`data/apply-top50-universities-summary.csv`](./data/apply-top50-universities-summary.csv) — آمار تجمیعی و ۱۰۰٪ ناشناس نرخ پذیرش و فاند ۵۰ دانشگاه برتر دنیا از ۱٬۱۳۶ تصمیم اپلای کامپیوتر ([نسخهٔ تعاملی](https://kunkurcomputer.ir/apply)).
 
 ### نمونهٔ استفاده در Python
 

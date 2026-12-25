@@ -1,0 +1,51 @@
+﻿university,applied,accepted,rejected,funded,acceptance_rate_pct,phd_accepted,msc_accepted
+"University of Waterloo",53,27,26,16,50.9,9,18
+"Simon Fraser University (SFU)",50,23,27,16,46,4,19
+"University of British Columbia (UBC)",54,19,35,16,35.2,3,16
+"EPFL (Switzerland)",40,19,21,6,47.5,13,6
+"University of Southern California (USC)",32,15,17,9,46.9,15,0
+"University of Toronto",59,12,47,5,20.3,4,8
+"ETH Zurich (Switzerland)",23,12,11,5,52.2,4,8
+"McGill University",24,11,13,5,45.8,1,10
+"UC Irvine (UCI)",18,11,7,7,61.1,11,0
+"University of Alberta",34,10,24,9,29.4,1,9
+"Saarland / Max Planck (Germany)",15,9,6,0,60,5,4
+"Rice University",15,9,6,7,60,9,0
+"UC San Diego (UCSD)",31,8,23,4,25.8,8,0
+"York University",23,8,15,5,34.8,1,7
+"University of Calgary",10,8,2,5,80,0,8
+"UIUC",19,7,12,3,36.8,6,1
+"Politecnico di Milano (Italy)",17,7,10,1,41.2,0,7
+"UC Santa Barbara (UCSB)",16,7,9,4,43.8,7,0
+"Stony Brook University",12,7,5,4,58.3,5,2
+"Boston University",18,6,12,2,33.3,6,0
+"Northeastern University",13,6,7,1,46.2,5,1
+"UCR",9,6,3,5,66.7,6,0
+"UC Davis",8,6,2,5,75,6,0
+"Concordia University",6,6,0,4,100,0,6
+"Western University (Canada)",15,5,10,2,33.3,1,4
+"Cornell University",12,5,7,4,41.7,4,1
+"New York University (NYU)",17,4,13,3,23.5,4,0
+"IST Austria",16,4,12,2,25,4,0
+"University of Pennsylvania",8,4,4,2,50,4,0
+"Georgia Tech",7,4,3,1,57.1,4,0
+"UMass Amherst",5,4,1,2,80,3,1
+"University of Manitoba",4,4,0,2,100,0,4
+"University of Wisconsin",4,4,0,1,100,4,0
+"MIT",17,3,14,1,17.6,2,1
+"UCLA",13,3,10,3,23.1,3,0
+"University of Maryland (UMD)",9,3,6,2,33.3,2,1
+"University of Michigan",9,3,6,2,33.3,2,1
+"Northwestern",5,3,2,2,60,3,0
+"Johns Hopkins University",5,3,2,3,60,3,0
+"Pennsylvania State University",4,3,1,1,75,3,0
+"University of Ottawa",3,3,0,2,100,1,2
+"Kingston",3,3,0,0,100,0,3
+"University of Central Florida (UCF)",3,3,0,1,100,3,0
+"UT Austin",6,2,4,1,33.3,2,0
+"McMaster University",6,2,4,1,33.3,1,1
+"TU Delft (Netherlands)",5,2,3,2,40,0,2
+"University of Utah",4,2,2,1,50,1,1
+"University of Virginia",4,2,2,2,50,2,0
+"University of Cambridge (UK)",4,2,2,1,50,2,0
+"UCSC",4,2,2,2,50,2,0
