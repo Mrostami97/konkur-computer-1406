@@ -23,3 +23,24 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Optimal Daily Study Hours & Study-to-Test Ratio (3 Phases)**](https://kunkurcomputer.ir/guides/master-computer-study-hours-and-test-ratio-1406)
 - [**English Reading Comprehension & Cloze Strategy (0% to 50%)**](https://kunkurcomputer.ir/guides/master-computer-english-reading-and-cloze-strategy-1406)
 - [**Main 1406 Hub (`kunkurcomputer.ir`)**](https://kunkurcomputer.ir/) · [**Study Planner**](https://kunkurcomputer.ir/study-planner) · [**Printable A4 Poster**](https://kunkurcomputer.ir/poster-1406)
+
+## 4. Deep Mastery Formula Sheets — 100% of All 11 Official 1406 Subjects (Phases 81–82)
+
+- [**Operating Systems (×4):** Processes, Threads, Semaphores & Synchronization 1406](https://kunkurcomputer.ir/guides/operating-systems-process-threads-and-synchronization-1406)
+- [**Data Structures & Algorithms (×4):** Graphs, BFS/DFS, Topological Sort & SCC 1406](https://kunkurcomputer.ir/guides/data-structures-graphs-bfs-dfs-topological-scc-1406)
+- [**Computer Architecture (×4):** Virtual Memory, TLB & Page Table Hierarchy 1406](https://kunkurcomputer.ir/guides/computer-architecture-memory-hierarchy-and-virtual-memory-1406)
+- [**Digital Logic (×4):** Combinational Circuits, MUX, Decoders & Adders 1406](https://kunkurcomputer.ir/guides/digital-logic-combinational-mux-decoder-adders-1406)
+- [**Theory of Automata (×4):** Turing Machines, Decidability & Rice's Theorem 1406](https://kunkurcomputer.ir/guides/automata-turing-machines-decidability-and-rice-theorem-1406) · [Michigan Tech PhD TOC Grade A (94%+) Audio Evidence](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
+- [**Artificial Intelligence (×4):** A* Consistency, Alpha-Beta Pruning & Bayesian d-Separation 1406](https://kunkurcomputer.ir/guides/artificial-intelligence-heuristics-alpha-beta-and-bayesian-1406)
+- [**Discrete Math (×2):** Graph Theory, Combinatorics, Derangements & Recurrences 1406](https://kunkurcomputer.ir/guides/discrete-math-graph-theory-combinatorics-and-recurrences-1406)
+- [**Linear Algebra (×2, New 1406):** Orthogonality, 4 Fundamental Subspaces, SVD & Determinants 1406](https://kunkurcomputer.ir/guides/linear-algebra-orthogonality-svd-and-determinants-1406)
+- [**Programming Fundamentals C/C++ (×4, New 1406):** Stack/Heap Memory, Struct Padding, Bitwise & Recursion 1406](https://kunkurcomputer.ir/guides/programming-fundamentals-c-memory-structs-and-recursion-1406)
+
+## 5. High-Intent 1406 Exam Logistics, Tuition ROI, Self-Study & Apply Ranking (Phase 80)
+
+- [**Exam Registration Card, Defect Booths & Exam Centers 1406**](https://kunkurcomputer.ir/guides/master-computer-registration-card-and-exam-centers-1406)
+- [**1406 Results Timeline, Preliminary Scorecard & Green Scorecard**](https://kunkurcomputer.ir/guides/master-computer-1406-results-timeline-and-selection-dates)
+- [**Master's Computer Engineering Tuition Fees 1406 (Night, Pardis, Non-Profit & Azad)**](https://kunkurcomputer.ir/guides/master-computer-tuition-fees-1406-night-pardis-azad)
+- [**100% Free Self-Study & Top-Rank Roadmap 1406**](https://kunkurcomputer.ir/guides/master-computer-free-courses-and-self-study-1406) · [**Free-First Courses & Question Bank Store**](https://kunkurcomputer.ir/products)
+- [**Top 10 Fatal Konkur Study Mistakes & 4-Week Percentage Recovery**](https://kunkurcomputer.ir/guides/master-computer-1406-study-mistakes-and-percentage-recovery)
+- [**Best Iranian Universities for CS Apply & PhD Abroad (1,136 Real Decisions)**](https://kunkurcomputer.ir/guides/master-computer-universities-apply-and-phd-abroad-ranking) · [**Interactive Apply Hub**](https://kunkurcomputer.ir/apply)
