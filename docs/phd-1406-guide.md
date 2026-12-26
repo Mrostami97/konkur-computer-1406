@@ -22,3 +22,8 @@
 - [**Master's 1406 Late Registration Extension & Application Editing Guide**](https://kunkurcomputer.ir/guides/master-computer-registration-edit-and-late-deadline-1406)
 - [**Computer Networks Mastery Guide (IT 1276 & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-computer-networks-routing-tcp-and-security-1406)
 - [**Databases Mastery Guide (IT 1276 & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-databases-transactions-acid-indexing-and-sql-1406)
+
+## PhD 1406 Interview Preparation (50% Oral & Research Weight)
+
+- [**Writing a 3-Page PhD Research Proposal, SOP & Advisor Outreach Email (1406)**](https://kunkurcomputer.ir/guides/phd-computer-1406-research-proposal-sop-and-advisor-email-guide)
+- [**1405 PhD Official Booklets & Answer Keys Archive (Free PDF)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys/1405/phd) · [**PhD 1406 Calculator (1-5-5)**](https://kunkurcomputer.ir/phd)
