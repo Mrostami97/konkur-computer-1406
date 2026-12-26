@@ -62,3 +62,15 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Algorithms: Divide & Conquer, Master Theorem & Amortized Analysis (1406)**](https://kunkurcomputer.ir/guides/algorithms-divide-and-conquer-master-theorem-and-amortized-1406)
 - [**Digital Logic: Karnaugh Maps, Quine-McCluskey & Static/Dynamic Hazards (1406)**](https://kunkurcomputer.ir/guides/digital-logic-karnaugh-map-quine-mccluskey-and-hazards-1406) · [**Free K-Map Solver**](https://kunkurcomputer.ir/cs-tools)
 - [**Discrete Math: Relations, Posets, Lattices & Generating Functions (1406)**](https://kunkurcomputer.ir/guides/discrete-math-relations-posets-lattices-and-generating-functions-1406)
+
+## Complete 11-Subject Deep Chapter Mastery Library (1406 Live — 653 URLs)
+
+- [**AI: CSP (AC-3, MRV/LCV), First-Order Logic & Machine Learning (1406)**](https://kunkurcomputer.ir/guides/artificial-intelligence-csp-logic-and-machine-learning-1406)
+- [**Operating Systems: Page Replacement (FIFO/LRU/Clock), Belady's Anomaly & Thrashing**](https://kunkurcomputer.ir/guides/operating-systems-page-replacement-belady-and-working-set-1406)
+- [**Operating Systems: Protection, Security (ACL/Capability), Containers & Virtualization**](https://kunkurcomputer.ir/guides/operating-systems-virtualization-containers-and-security-protection-1406)
+- [**Automata Theory: CFG Simplification, CNF/GNF, CYK Algorithm & DPDA vs NPDA**](https://kunkurcomputer.ir/guides/automata-cfg-chomsky-greibach-cyk-and-pda-1406) · [**Michigan Tech PhD Proof**](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
+- [**Linear Algebra (New 1406): Vector Spaces, Rank-Nullity Theorem & Linear Maps**](https://kunkurcomputer.ir/guides/linear-algebra-vector-spaces-rank-nullity-and-linear-maps-1406)
+- [**Programming Fundamentals (New 1406): C/C++ Pointer-to-Array, Strings, Function Pointers & Scope**](https://kunkurcomputer.ir/guides/programming-fundamentals-c-pointers-arrays-strings-and-files-1406)
+- [**Computer Architecture: Hardwired vs Microprogrammed Control & RISC/CISC (1406)**](https://kunkurcomputer.ir/guides/computer-architecture-microprogrammed-vs-hardwired-control-1406)
+- [**Data Structures: Hashing, Collision Resolution, Bloom Filters & Tries (1406)**](https://kunkurcomputer.ir/guides/data-structures-hashing-collision-skip-lists-and-tries-1406)
+- [**Statistics: Hypothesis Testing (α/β/Power), Confidence Intervals & Linear Regression**](https://kunkurcomputer.ir/guides/statistics-hypothesis-testing-confidence-intervals-and-regression-1406)
