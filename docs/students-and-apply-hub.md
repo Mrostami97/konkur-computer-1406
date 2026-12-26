@@ -28,3 +28,11 @@ Explore year-by-year question counts, 5-year trends, and worked solutions across
 - **[محاسبه‌گر معدل ترم، مشروطی و حذف اضطراری (kunkurcomputer.ir/term-gpa)](https://kunkurcomputer.ir/term-gpa)** — Golestan/Amoozeshyar GPA & target solver.
 - **[ارزیاب شانس استعداد درخشان ارشد کامپیوتر (kunkurcomputer.ir/brilliant-talents)](https://kunkurcomputer.ir/brilliant-talents)** — Top-20% without-exam admission evaluator.
 - **[مرجع اصلی کنکور ارشد کامپیوتر ۱۴۰۶ (شروع رایگان)](https://kunkurcomputer.ir/)** — Try free tools, sample videos & tests first, then upgrade single subjects at minimal cost.
+
+## MSc Life, Dormitories, Work-Study Balance & Lab/TA Guides (1406)
+
+- [**Tehran MSc Dormitories, Student Welfare Loans & Living Costs (1406)**](https://kunkurcomputer.ir/guides/master-computer-dormitory-scholarship-and-living-costs-tehran-1406)
+- [**Working While Studying Computer MSc: Class Schedules & Attendance (1406)**](https://kunkurcomputer.ir/guides/master-computer-working-while-studying-and-class-schedules-1406)
+- [**Changing Orientation, University Transfer & Guest Semester Rules (1406)**](https://kunkurcomputer.ir/guides/master-computer-changing-orientation-and-transfer-rules-1406)
+- [**Joining Research Labs, TA/RA Positions & GitHub Portfolio in Semester 1**](https://kunkurcomputer.ir/guides/master-computer-interview-and-portfolio-for-ta-and-labs-1406)
+- [**Michigan Tech PhD Student Audio Review (Grade A >94%) & Apply Seminar**](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
