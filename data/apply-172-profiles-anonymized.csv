@@ -1,0 +1,173 @@
+﻿profile_id,source_university,source_degree,major,target_degree,gpa_out_of_20,english_test,english_score,gre,has_paper,has_ta,field_group,accepted_count,rejected_count,has_funding,admitted_universities
+sut-ee-002,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,19.01,TOEFL,113,,true,true,هوش مصنوعی، یادگیری ماشین و داده,6,2,true,University College London (UCL) | University of Cambridge (UK) | IST Austria | EPFL (Switzerland) | ELLIS | University of British Columbia (UBC)
+sut-ce-034,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.9,TOEFL,116,170,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,6,5,false,UIUC | University of Southern California (USC) | University of Toronto | University of Waterloo | Saarland / Max Planck (Germany) | IST Austria
+sut-ce-051,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.9,TOEFL,107,167,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,6,3,true,Cornell University | UIUC | Princeton University | University of Washington | University of British Columbia (UBC) | ETH Zurich (Switzerland)
+sut-ce-044,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.65,,,,true,false,هوش مصنوعی، یادگیری ماشین و داده,6,9,false,University of Southern California (USC) | Northwestern | Ohio State University | U of Chicago | University of North Carolina | University of Alberta
+sbu-033,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.33,TOEFL,99,,true,true,هوش مصنوعی، یادگیری ماشین و داده,6,16,true,University of Rochester | Stony Brook University | Virginia Tech | University of Utah | University of Delaware | University of Florida
+sut-ee-035,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی برق (EE),PhD,17.55,TOEFL,107,,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,6,1,true,University of Waterloo | University of Toronto | EPFL (Switzerland) | Johns Hopkins University | UC Irvine (UCI) | Cornell University
+sut-ee-023,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.4,TOEFL,100,,false,true,هوش مصنوعی، یادگیری ماشین و داده,6,1,true,McGill University | Boston University | Northeastern University | University of Waterloo | UIC | NC State University
+sbu-032,دانشگاه شهید بهشتی,کارشناسی ارشد,مهندسی کامپیوتر (CE),MSc,14.85,IELTS,7,,false,true,سایر گرایش‌های کامپیوتر و برق,6,3,false,Sussex | Essex | Surrey | Kent | University of East London | Coventry London
+sut-ee-021,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.55,TOEFL,104,,true,true,هوش مصنوعی، یادگیری ماشین و داده,5,2,true,University of British Columbia (UBC) | University of Waterloo | Saarland / Max Planck (Germany) | University of Southern California (USC) | University of Vienna
+sut-ee-004,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.23,TOEFL,105,,true,true,هوش مصنوعی، یادگیری ماشین و داده,5,3,true,University of Southern California (USC) | Rice University | EPFL (Switzerland) | University of British Columbia (UBC) | McGill University
+sut-ee-029,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.96,TOEFL,100,,false,true,شبکه، امنیت و سیستم‌های توزیع‌شده,5,0,true,UC San Diego (UCSD) | UCR | University of Toronto | McGill University | University of Waterloo
+sut-ce-032,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.65,,,,false,false,سایر گرایش‌های کامپیوتر و برق,5,3,true,ETH Zurich (Switzerland) | University of British Columbia (UBC) | IST Austria | Saarland / Max Planck (Germany) | UC Santa Barbara (UCSB)
+sut-ee-039,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.67,TOEFL,100,,false,true,رباتیک، کنترل و پردازش سیگنال,5,2,true,Purdue University | University of Southern California (USC) | University of Pennsylvania | Georgia Tech | Northwestern
+sut-ee-019,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,19.26,TOEFL,112,,false,true,هوش مصنوعی، یادگیری ماشین و داده,4,0,true,University of Michigan | University of Calgary | University of Toronto | University of Waterloo
+sut-ce-015,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),PhD,18.88,TOEFL,84,168,false,false,معماری، سخت‌افزار و سیستم‌های نهفته,4,4,true,UC Santa Barbara (UCSB) | Arizona State University (ASU) | UC Davis | Stony Brook University
+sut-ce-060,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),MSc / PhD,18.48,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,4,7,false,Simon Fraser University (SFU) | McGill University | University of Waterloo | University of Toronto
+sbu-038,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.47,IELTS,7,,false,true,هوش مصنوعی، یادگیری ماشین و داده,4,8,false,University of Freiburg | University of Bonn | University of Göttingen | Queen Mary university of London
+sut-ee-034,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.37,TOEFL,116,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,4,0,true,UIUC | Cornell University | University of Southern California (USC) | University of Toronto
+sbu-056,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.11,IELTS,7,,true,true,هوش مصنوعی، یادگیری ماشین و داده,4,10,true,University of Calgary | Simon Fraser University (SFU) | University of Manchester | Glascow
+sut-ee-017,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.79,TOEFL,98,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,4,2,true,New York University (NYU) | Northeastern University | Boston University | University of British Columbia (UBC)
+sut-ce-042,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.71,TOEFL,112,170,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,4,8,true,University of Southern California (USC) | University of Wisconsin | University of Waterloo | Simon Fraser University (SFU)
+sut-ee-026,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.52,TOEFL,115,169,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,4,1,true,University of Wisconsin | Northwestern | UF (University of Florida) | University of Ottawa
+sut-ce-065,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.3,,,,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,4,6,true,University of Southern California (USC) | University of Waterloo | University of British Columbia (UBC) | Simon Fraser University (SFU)
+sut-ce-030,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.17,TOEFL,114,167,true,false,هوش مصنوعی، یادگیری ماشین و داده,4,15,true,University of Edinburgh | Universiteit van Amsterdam | TU Delft (Netherlands) | University of Copenhagen
+sbu-034,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.4,IELTS,7,,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,4,4,false,McMaster University | Dundee | Sussex | Kingston
+sut-ce-038,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,16.22,TOEFL,110,165,false,false,هوش مصنوعی، یادگیری ماشین و داده,4,6,true,Simon Fraser University (SFU) | Stony Brook University | UCR | Saarland / Max Planck (Germany)
+sbu-052,دانشگاه شهید بهشتی,کارشناسی,مهندسی برق (EE),MSc,16.14,TOEFL,106,,true,true,هوش مصنوعی، یادگیری ماشین و داده,4,12,false,Politecnico di Milano (Italy) | TU Graz | Ruhr-Universität Bochum (RUB) | Technische Universität Chemnitz
+sut-ce-011,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,18.77,TOEFL,100,169,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,5,false,ETH Zurich (Switzerland) | EPFL (Switzerland) | University of Toronto
+sut-ee-030,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.46,TOEFL,106,,false,true,هوش مصنوعی، یادگیری ماشین و داده,3,4,true,University of British Columbia (UBC) | EPFL (Switzerland) | University of Edinburgh
+sut-ce-029,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.43,TOEFL,100,165,true,false,شبکه، امنیت و سیستم‌های توزیع‌شده,3,5,true,University of Waterloo | ETH Zurich (Switzerland) | UC Irvine (UCI)
+sbu-045,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.37,TOEFL,109,,false,true,شبکه، امنیت و سیستم‌های توزیع‌شده,3,4,true,University of Florida | Boston University | Stony Brook University
+sut-ce-049,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.3,TOEFL,100,169,true,false,مهندسی نرم‌افزار، سیستم و الگوریتم,3,9,false,University of Waterloo | University of Pennsylvania | UC Irvine (UCI)
+sut-ee-006,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.13,TOEFL,114,,true,true,هوش مصنوعی، یادگیری ماشین و داده,3,4,true,University of Waterloo | McGill University | Johns Hopkins University
+sut-ee-032,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.73,TOEFL,104,168,false,true,سایر گرایش‌های کامپیوتر و برق,3,6,false,Western University (Canada) | Northeastern University | University of Houston
+sut-ce-064,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.68,TOEFL,105,169,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,6,true,Simon Fraser University (SFU) | University of Waterloo | UIUC
+sut-ee-018,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.64,TOEFL,112,,false,true,هوش مصنوعی، یادگیری ماشین و داده,3,1,true,University of Maryland (UMD) | UC Santa Barbara (UCSB) | University of Alberta
+sbu-024,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.5,IELTS,8,,false,true,هوش مصنوعی، یادگیری ماشین و داده,3,2,true,University of Ottawa | York University | Concordia University
+sut-ee-012,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.41,TOEFL,90,,true,true,هوش مصنوعی، یادگیری ماشین و داده,3,2,true,New York University (NYU) | McGill University | University of Waterloo
+sbu-036,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.4,IELTS,8,,true,true,هوش مصنوعی، یادگیری ماشین و داده,3,4,true,University of Calgary | Kingston | Queen Mary
+sut-ee-008,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.4,TOEFL,104,,false,true,سایر گرایش‌های کامپیوتر و برق,3,4,true,University of Waterloo | Western University (Canada) | Ohio State University
+sut-ee-009,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.2,TOEFL,103,,true,true,سایر گرایش‌های کامپیوتر و برق,3,3,true,University of Houston | University of Southern California (USC) | Northeastern University
+sut-ee-038,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.17,TOEFL,114,,true,true,شبکه، امنیت و سیستم‌های توزیع‌شده,3,2,true,York University | University of Alberta | University of British Columbia (UBC)
+sut-ce-062,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.07,TOEFL,106,168,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,6,false,McGill University | University of Tübingen | Simon Fraser University (SFU)
+sut-ce-050,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.06,TOEFL,114,169,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,7,true,Simon Fraser University (SFU) | Saarland / Max Planck (Germany) | IST Austria
+sut-ce-010,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,17,TOEFL,88,,true,false,هوش مصنوعی، یادگیری ماشین و داده,3,5,true,University of British Columbia (UBC) | McGill University | Simon Fraser University (SFU)
+sbu-013,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.77,TOEFL,109,321,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,3,0,true,University of Calgary | Universiry of Concordia | University of Alberta
+sut-ee-014,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.36,TOEFL,98,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,3,5,true,University of Calgary | Northeastern University | Drexel University
+sbu-051,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.07,TOEFL,104,313,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,3,9,true,Twente University | University of Maryland (UMD) | RIT
+sut-ce-047,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,16,TOEFL,101,163,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,3,true,UMass Amherst | Colorado State University | UCR
+sut-ce-024,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),PhD,15.8,TOEFL,108,166,false,false,هوش مصنوعی، یادگیری ماشین و داده,3,10,true,UMass Amherst | University of Nevada Las Vegas (UNLV) | Claremont Graduate University
+sbu-015,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,15.1,IELTS,7,,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,3,2,false,University of Genova | University of Pisa | Sapienza
+sbu-014,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,14.7,TOEFL,90,310,true,true,هوش مصنوعی، یادگیری ماشین و داده,3,8,false,Saarland / Max Planck (Germany) | University of Kentucky | Politecnico di Milano (Italy)
+sut-ce-012,دانشگاه صنعتی شریف,کارشناسی ارشد,علوم کامپیوتر (CS),PhD,19.36,,,,true,false,شبکه، امنیت و سیستم‌های توزیع‌شده,2,2,true,Simon Fraser University (SFU) | Saarland / Max Planck (Germany)
+sut-ee-003,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,19.24,TOEFL,108,,false,true,سایر گرایش‌های کامپیوتر و برق,2,0,true,University of British Columbia (UBC) | University of Toronto
+sut-ce-043,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,19.02,TOEFL,101,,true,false,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,University of Alberta | Simon Fraser University (SFU)
+sut-ce-055,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,18.97,TOEFL,93,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,5,false,ETH Zurich (Switzerland) | Rice University
+sut-ce-018,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),PhD,18.93,TOEFL,87,165,true,false,معماری، سخت‌افزار و سیستم‌های نهفته,2,9,true,Pennsylvania State University | Simon Fraser University (SFU)
+sut-ee-010,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.78,TOEFL,99,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,3,true,University of Waterloo | Purdue University
+sbu-040,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.67,TOEFL,103,316,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,3,false,"Cornell University | Aalto University, Finland"
+sbu-016,دانشگاه شهید بهشتی,کارشناسی,مهندسی برق (EE),PhD,18.46,TOEFL,112,,true,true,هوش مصنوعی، یادگیری ماشین و داده,2,5,true,University of Ottawa | York University
+sbu-026,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.28,,,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,Uninversity of Alberta | University of Windsor
+sut-ce-068,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),MSc / PhD,18.2,TOEFL,101,155,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,4,true,UCSC | UC Davis
+sbu-059,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.06,TOEFL,104,,true,true,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,University of Waterloo | University of Alberta
+sbu-025,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.98,IELTS,8,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,2,false,University of Surrey | QMUL
+sut-ce-031,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,17.75,TOEFL,84,169,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,2,4,true,University of Virginia | UC Irvine (UCI)
+sut-ce-002,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc,17.7,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,University of Waterloo | Concordia University
+sut-ce-054,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.7,TOEFL,112,163,true,false,رباتیک، کنترل و پردازش سیگنال,2,4,true,University of Waterloo | Simon Fraser University (SFU)
+sut-ce-001,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,17.47,TOEFL,101,169,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,10,true,Concordia University | University of Central Florida (UCF)
+sut-ee-016,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.3,,,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,0,true,Pennsylvania State University | University of Manitoba
+sbu-012,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.14,IELTS,7,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,University of Alberta | Western University (Canada)
+sbu-021,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.14,,,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,2,0,true,Politecnico di Milano (Italy) | University of NewBrunswick
+sbu-010,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.05,IELTS,6.5,,false,true,سایر گرایش‌های کامپیوتر و برق,2,4,true,Umea University | University of Eastern Finland
+sbu-030,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.01,IELTS,6.5,,true,true,هوش مصنوعی، یادگیری ماشین و داده,2,4,true,York University | Politecnico di Milano (Italy)
+sut-ce-005,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,17,TOEFL,109,147,true,false,هوش مصنوعی، یادگیری ماشین و داده,2,8,true,University of Toronto | UCR
+sut-ee-027,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.95,TOEFL,113,169,true,true,سایر گرایش‌های کامپیوتر و برق,2,2,true,University of British Columbia (UBC) | Lund University
+sut-ee-041,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.45,TOEFL,106,,false,true,سایر گرایش‌های کامپیوتر و برق,2,3,true,New York University (NYU) | Northeastern University
+sut-ce-046,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,15.85,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,6,true,Victoria | York University
+sbu-022,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,15.73,IELTS,8,,false,true,هوش مصنوعی، یادگیری ماشین و داده,2,4,false,University of South-Eastern Norway | Ostfold University
+sbu-039,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,14.35,IELTS,8,,false,false,سایر گرایش‌های کامپیوتر و برق,2,1,true,Abertay University | Alpen-Adria University Klagenfurt
+sut-ce-027,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,,TOEFL,110,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,1,true,University of Calgary | Washington State University
+sut-ce-041,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,,TOEFL,95,,false,false,هوش مصنوعی، یادگیری ماشین و داده,2,7,true,York University | University of Central Florida (UCF)
+sut-ee-024,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی برق (EE),PhD,19.54,TOEFL,108,168,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,0,false,University of British Columbia (UBC)
+sut-ee-037,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,19.53,TOEFL,100,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,0,false,EPFL (Switzerland)
+sut-ce-026,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,19.03,,,,false,false,معماری، سخت‌افزار و سیستم‌های نهفته,1,0,true,UCR
+sut-ce-063,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),MSc / PhD,18.97,TOEFL,110,164,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,1,3,false,University of Manitoba
+sut-ee-040,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.81,TOEFL,97,170,false,true,شبکه، امنیت و سیستم‌های توزیع‌شده,1,1,true,EPFL (Switzerland)
+sut-ce-003,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.58,TOEFL,113,170,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,2,false,University of Waterloo
+sut-ee-025,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.5,TOEFL,101,,false,false,سایر گرایش‌های کامپیوتر و برق,1,3,false,EPFL (Switzerland)
+sut-ee-020,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.44,TOEFL,112,,true,true,هوش مصنوعی، یادگیری ماشین و داده,1,3,true,University of Waterloo
+sut-ce-045,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.4,TOEFL,99,170,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,9,true,Simon Fraser University (SFU)
+sut-ee-042,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,18.4,TOEFL,103,,false,false,سایر گرایش‌های کامپیوتر و برق,1,2,false,EPFL (Switzerland)
+sbu-058,دانشگاه شهید بهشتی,کارشناسی ارشد,مهندسی برق (EE),PhD,18.22,IELTS,7.5,167,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,1,14,true,McMaster University
+sbu-050,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.02,IELTS,7,,true,true,شبکه، امنیت و سیستم‌های توزیع‌شده,1,2,false,Stony Brook University
+sbu-054,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,17.94,IELTS,8,,false,true,سایر گرایش‌های کامپیوتر و برق,1,0,true,University of British Columbia (UBC)
+sbu-035,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,17.91,TOEFL,107,,false,true,سایر گرایش‌های کامپیوتر و برق,1,3,true,University of Calgary
+sbu-055,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.91,TOEFL,84,,true,true,مهندسی نرم‌افزار، سیستم و الگوریتم,1,1,false,Politecnico di Torino (PoliTo)
+sbu-046,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.74,TOEFL,104,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,1,false,Politecnico di Milano (Italy)
+sbu-042,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.7,IELTS,7.5,167,false,true,شبکه، امنیت و سیستم‌های توزیع‌شده,1,14,true,McMaster University
+sut-ce-013,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,17.63,TOEFL,105,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,7,true,UCR
+sut-ee-007,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.63,IELTS,7,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,2,true,University of Waterloo
+sbu-041,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.57,IELTS,7.5,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,3,false,Worcester
+sbu-011,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.49,IELTS,7.5,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,1,true,University of Alberta
+sut-ce-009,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.45,TOEFL,100,,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,6,true,UC Irvine (UCI)
+sut-ee-001,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.42,IELTS,7,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,3,true,University of British Columbia (UBC)
+sut-ce-061,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.31,TOEFL,109,168,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,2,true,University of Waterloo
+sbu-002,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,17.17,TOEFL,90,314,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,6,true,Politecnico di Milano (Italy)
+sut-ee-011,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.15,TOEFL,102,,true,true,سایر گرایش‌های کامپیوتر و برق,1,2,true,Western University (Canada)
+sut-ce-058,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.14,TOEFL,106,,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,2,true,Simon Fraser University (SFU)
+sut-ce-035,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.08,,,,true,false,معماری، سخت‌افزار و سیستم‌های نهفته,1,4,false,Saarland / Max Planck (Germany)
+sbu-003,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.9,IELTS,7,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,1,5,false,Uppsala
+sbu-044,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,16.7,IELTS,6,,true,true,رباتیک، کنترل و پردازش سیگنال,1,1,false,University of Calgary
+sut-ce-040,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.55,TOEFL,105,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,0,false,York University
+sbu-028,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,16.53,TOEFL,109,,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,1,6,false,Stony Brook University
+sut-ee-028,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.39,,,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,1,3,true,University of British Columbia (UBC)
+sut-ee-031,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.28,,,,false,true,هوش مصنوعی، یادگیری ماشین و داده,1,0,false,Vanderbilt University
+sbu-019,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,16.02,TOEFL,114,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,1,2,true,Oklahoma
+sbu-027,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.01,TOEFL,85,,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,1,0,false,Hochschule Rhein-Waal
+sut-ce-059,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),MSc / PhD,16,TOEFL,97,315,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,1,true,University of Central Florida (UCF)
+sut-ce-017,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),PhD,15.8,TOEFL,97,162,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,1,5,true,UMass Amherst
+sut-ce-020,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,15.8,TOEFL,89,,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,0,true,Concordia University
+sut-ee-036,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی برق (EE),PhD,15.77,TOEFL,107,170,false,true,شبکه، امنیت و سیستم‌های توزیع‌شده,1,0,true,University of Virginia
+sut-ee-033,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,15.5,TOEFL,112,,false,true,سایر گرایش‌های کامپیوتر و برق,1,0,false,McGill University
+sut-ce-070,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,14.8,TOEFL,99,,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,2,true,Simon Fraser University (SFU)
+sut-ce-048,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,14.37,TOEFL,107,170,false,false,هوش مصنوعی، یادگیری ماشین و داده,1,7,true,Simon Fraser University (SFU)
+sbu-001,دانشگاه شهید بهشتی,کارشناسی,مهندسی برق (EE),PhD,14,TOEFL,101,,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,1,3,false,University of South Florida
+sbu-017,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,,TOEFL,105,,true,false,سایر گرایش‌های کامپیوتر و برق,1,0,false,York University
+sut-ce-007,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,,TOEFL,106,,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,0,true,Concordia University
+sut-ce-039,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),PhD,,TOEFL,103,,true,false,هوش مصنوعی، یادگیری ماشین و داده,1,2,false,Simon Fraser University (SFU)
+sut-ce-069,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc,,TOEFL,95,,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,1,1,false,Simon Fraser University (SFU)
+sbu-043,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,19.35,IELTS,8,,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,1,false,
+sut-ce-036,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.86,TOEFL,100,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-019,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,18.77,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-028,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,18.7,,,,true,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-057,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,18.56,IELTS,6.5,,true,false,شبکه، امنیت و سیستم‌های توزیع‌شده,0,2,false,
+sbu-053,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.4,IELTS,7.5,,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sbu-048,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.33,TOEFL,100,,false,true,سایر گرایش‌های کامپیوتر و برق,0,3,false,
+sut-ce-056,دانشگاه صنعتی شریف,کارشناسی ارشد,علوم کامپیوتر (CS),PhD,18.26,TOEFL,98,166,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-022,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,18.21,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-023,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,18.15,,,,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,0,0,false,
+sbu-018,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,18.13,TOEFL,107,,false,true,معماری، سخت‌افزار و سیستم‌های نهفته,0,0,false,
+sut-ee-022,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,17.96,,,,false,false,سایر گرایش‌های کامپیوتر و برق,0,0,false,
+sbu-049,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.75,TOEFL,98,,true,true,هوش مصنوعی، یادگیری ماشین و داده,0,5,false,
+sbu-023,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.72,IELTS,8,,true,true,رباتیک، کنترل و پردازش سیگنال,0,1,false,
+sbu-004,دانشگاه شهید بهشتی,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,17.59,TOEFL,93,,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,6,false,
+sut-ce-037,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,17.51,TOEFL,95,,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,0,0,false,
+sbu-047,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.45,TOEFL,99,,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sbu-037,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.41,IELTS,7.5,,true,true,مهندسی نرم‌افزار، سیستم و الگوریتم,0,3,false,
+sut-ce-053,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,17.35,TOEFL,101,170,false,false,سایر گرایش‌های کامپیوتر و برق,0,0,false,
+sbu-057,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.33,IELTS,7,,true,true,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sbu-009,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.26,TOEFL,97,,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,0,4,false,
+sbu-008,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.21,TOEFL,95,308,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,0,12,false,
+sut-ce-016,دانشگاه صنعتی شریف,کارشناسی ارشد,علوم کامپیوتر (CS),PhD,17.2,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-008,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17.13,IELTS,7.5,,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,0,0,false,
+sut-ce-067,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی برق (EE),PhD,17.1,TOEFL,100,170,true,false,شبکه، امنیت و سیستم‌های توزیع‌شده,0,3,false,
+sbu-031,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.06,IELTS,7,,true,true,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sbu-006,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,17.05,TOEFL,103,314,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,6,false,
+sut-ce-025,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,17,TOEFL,114,167,true,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ee-013,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.9,TOEFL,105,,false,false,رباتیک، کنترل و پردازش سیگنال,0,0,false,
+sut-ce-014,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی کامپیوتر (CE),PhD,16.87,,,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sut-ce-052,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),MSc,16.69,TOEFL,104,168,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,4,false,
+sbu-005,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.65,TOEFL,96,,false,true,سایر گرایش‌های کامپیوتر و برق,0,7,false,
+sbu-029,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,16.43,TOEFL,114,327,true,true,هوش مصنوعی، یادگیری ماشین و داده,0,2,false,
+sut-ee-005,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,16.34,IELTS,7.5,170,false,false,سایر گرایش‌های کامپیوتر و برق,0,8,false,
+sut-ce-071,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc,16,TOEFL,106,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,0,false,
+sbu-020,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),PhD,15.96,IELTS,7.5,,false,true,مهندسی نرم‌افزار، سیستم و الگوریتم,0,0,false,
+sut-ce-066,دانشگاه صنعتی شریف,کارشناسی ارشد,مهندسی برق (EE),PhD,15.79,TOEFL,108,165,false,false,شبکه، امنیت و سیستم‌های توزیع‌شده,0,0,false,
+sut-ce-006,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,15.75,TOEFL,92,,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,3,false,
+sbu-007,دانشگاه شهید بهشتی,کارشناسی,مهندسی کامپیوتر (CE),MSc,15.2,TOEFL,101,317,false,true,هوش مصنوعی، یادگیری ماشین و داده,0,4,false,
+sut-ce-004,دانشگاه صنعتی شریف,کارشناسی,مهندسی کامپیوتر (CE),MSc / PhD,15.1,,,,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,0,0,false,
+sut-ce-021,دانشگاه صنعتی شریف,کارشناسی ارشد,علوم کامپیوتر (CS),MSc / PhD,15,,,,false,false,مهندسی نرم‌افزار، سیستم و الگوریتم,0,0,false,
+sut-ce-033,دانشگاه صنعتی شریف,کارشناسی,علوم کامپیوتر (CS),MSc / PhD,,TOEFL,99,165,false,false,هوش مصنوعی، یادگیری ماشین و داده,0,5,false,
+sut-ee-015,دانشگاه صنعتی شریف,کارشناسی,مهندسی برق (EE),PhD,,TOEFL,98,,true,true,معماری، سخت‌افزار و سیستم‌های نهفته,0,3,false,

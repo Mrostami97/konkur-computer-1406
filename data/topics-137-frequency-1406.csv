@@ -1,0 +1,138 @@
+﻿subject_slug,chapter_code,chapter_title,topic_code,topic_title,total_questions,solved_questions,recent_5yr_questions,topic_url
+discrete-math,dm-counting,شمارش و احتمال گسسته,dm-counting-combinatorics,شمارش و ترکیبیات,281,281,61,https://kunkurcomputer.ir/topics/dm-counting-combinatorics
+artificial-intelligence,ai-logic,قید و منطق,ai-logic-logic,منطق و برنامه‌نویسی منطقی,245,245,49,https://kunkurcomputer.ir/topics/ai-logic-logic
+discrete-math,dm-graphs,رابطه، گراف و مدل محاسبات,dm-graphs-graphs,گراف‌ها، درخت‌ها و رنگ‌آمیزی,235,235,34,https://kunkurcomputer.ir/topics/dm-graphs-graphs
+english,en-vocab,واژگان و اصطلاحات,en-vocab-general,واژگان عمومی پرتکرار,181,181,14,https://kunkurcomputer.ir/topics/en-vocab-general
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-comparison,مرتب‌سازی‌های مقایسه‌ای (درجی، ادغامی، هرمی، سریع),179,179,42,https://kunkurcomputer.ir/topics/dsa-sorting-comparison
+english,en-vocab,واژگان و اصطلاحات,en-vocab-context,معنای واژه در بافت و هم‌آیی,179,179,10,https://kunkurcomputer.ir/topics/en-vocab-context
+computer-architecture,arch-cpu,ساختار پردازنده,arch-cpu-arith,نمایش داده و حساب کامپیوتر,165,165,29,https://kunkurcomputer.ir/topics/arch-cpu-arith
+artificial-intelligence,ai-search,عامل و جست‌وجو,ai-search-search,جست‌وجوی ناآگاهانه و آگاهانه,141,141,36,https://kunkurcomputer.ir/topics/ai-search-search
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-dp,برنامه‌ریزی پویا,139,139,25,https://kunkurcomputer.ir/topics/dsa-off-dp
+automata,aut-computability,محاسبه‌پذیری و پیچیدگی,aut-computability-decidability,تصمیم‌پذیری، بازگشتی و بازگشتی‌شمارش‌پذیر,129,129,5,https://kunkurcomputer.ir/topics/aut-computability-decidability
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-trees,درخت، درخت دودویی و پیمایش,127,127,9,https://kunkurcomputer.ir/topics/dsa-structures-trees
+discrete-math,dm-sets,مجموعه، تابع و عدد,dm-sets-relations,مجموعه، رابطه و تابع,124,124,16,https://kunkurcomputer.ir/topics/dm-sets-relations
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-greedy,الگوریتم‌های حریصانه و کد هافمن,123,123,28,https://kunkurcomputer.ir/topics/dsa-off-greedy
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-recurrences,روابط بازگشتی و حل آن‌ها,122,122,22,https://kunkurcomputer.ir/topics/dsa-analysis-recurrences
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-np,پیچیدگی محاسباتی، NP و کاهش,119,119,40,https://kunkurcomputer.ir/topics/dsa-off-np
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-heap,صف اولویت و هرم,118,118,21,https://kunkurcomputer.ir/topics/dsa-structures-heap
+digital-logic,dl-seq,مدارهای ترتیبی,dl-seq-fsm,ماشین حالت متناهی و طراحی زمان‌مند,118,118,25,https://kunkurcomputer.ir/topics/dl-seq-fsm
+computer-architecture,arch-cpu,ساختار پردازنده,arch-cpu-rtl,اسمبلی، انتقال ثبات و ریزعملیات,116,116,22,https://kunkurcomputer.ir/topics/arch-cpu-rtl
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-mst,درخت پوشای کمینه,114,114,21,https://kunkurcomputer.ir/topics/dsa-off-mst
+computer-architecture,arch-memory,حافظه و ورودی/خروجی,arch-memory-cache,حافظهٔ نهان,113,113,22,https://kunkurcomputer.ir/topics/arch-memory-cache
+discrete-math,dm-counting,شمارش و احتمال گسسته,dm-counting-recurrences,روابط بازگشتی و توابع مولد,106,106,25,https://kunkurcomputer.ir/topics/dm-counting-recurrences
+discrete-math,dm-logic,منطق و اثبات,dm-logic-propositional,منطق گزاره‌ها,105,105,17,https://kunkurcomputer.ir/topics/dm-logic-propositional
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-graph-basics,گراف و پیاده‌سازی آن,103,103,20,https://kunkurcomputer.ir/topics/dsa-advanced-graph-basics
+digital-logic,dl-boolean,جبر بول و نمایش,dl-boolean-gates,جبر بول، گیت‌ها و ساده‌سازی,101,101,14,https://kunkurcomputer.ir/topics/dl-boolean-gates
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-growth,رشد توابع و نمادهای مجانبی,97,97,34,https://kunkurcomputer.ir/topics/dsa-analysis-growth
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-bst,درخت دودویی جست‌وجو,97,97,24,https://kunkurcomputer.ir/topics/dsa-structures-bst
+statistics,st-prob,احتمال,st-prob-events,پیشامدها، احتمال شرطی و بیز,96,96,32,https://kunkurcomputer.ir/topics/st-prob-events
+digital-logic,dl-seq,مدارهای ترتیبی,dl-seq-counters,شمارنده و ثبات,96,96,22,https://kunkurcomputer.ir/topics/dl-seq-counters
+databases,db-sql,SQL و طراحی,db-sql-normalization,وابستگی تابعی و نرمال‌سازی,96,96,13,https://kunkurcomputer.ir/topics/db-sql-normalization
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-traversal,جست‌وجوی عمق‌اول و سطح‌اول و کاربردها,95,95,18,https://kunkurcomputer.ir/topics/dsa-advanced-traversal
+computer-architecture,arch-memory,حافظه و ورودی/خروجی,arch-memory-main,حافظهٔ اصلی، گذرگاه و ورودی/خروجی,93,93,19,https://kunkurcomputer.ir/topics/arch-memory-main
+digital-logic,dl-comb,مدارهای ترکیبی,dl-comb-mux,مالتی‌پلکسر، دیکودر و انکودر,93,93,23,https://kunkurcomputer.ir/topics/dl-comb-mux
+discrete-math,dm-logic,منطق و اثبات,dm-logic-predicate,منطق محمولات و سورها,88,88,20,https://kunkurcomputer.ir/topics/dm-logic-predicate
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-selection,مرتبهٔ آماری، کمینه و بیشینه و انتخاب k-امین,86,86,23,https://kunkurcomputer.ir/topics/dsa-sorting-selection
+automata,aut-computability,محاسبه‌پذیری و پیچیدگی,aut-computability-tm,ماشین تورینگ و تز چرچ–تورینگ,84,84,6,https://kunkurcomputer.ir/topics/aut-computability-tm
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-shortest-path,کوتاه‌ترین مسیر: دایکسترا و بلمن–فورد,82,82,21,https://kunkurcomputer.ir/topics/dsa-advanced-shortest-path
+automata,aut-cfl,زبان‌های مستقل از متن,aut-cfl-grammars,گرامرها و زبان‌های مستقل از متن,82,82,11,https://kunkurcomputer.ir/topics/aut-cfl-grammars
+automata,aut-fa,ماشین‌های حالت متناهی,aut-fa-dfa,پذیرندهٔ متناهی قطعی,79,79,9,https://kunkurcomputer.ir/topics/aut-fa-dfa
+automata,aut-regular,زبان‌ها و گرامرهای منظم,aut-regular-expressions,عبارات منظم,79,79,9,https://kunkurcomputer.ir/topics/aut-regular-expressions
+digital-logic,dl-boolean,جبر بول و نمایش,dl-boolean-kmap,نقشهٔ کارنو و فرم‌های استاندارد,78,78,16,https://kunkurcomputer.ir/topics/dl-boolean-kmap
+operating-systems,os-process,فرایند و نخ,os-process-scheduling,زمان‌بندی پردازنده,75,75,18,https://kunkurcomputer.ir/topics/os-process-scheduling
+databases,db-sql,SQL و طراحی,db-sql-queries,پرس‌وجوی SQL,75,75,13,https://kunkurcomputer.ir/topics/db-sql-queries
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-divide,تقسیم و حل (ادغامی، ضرب اعداد، جست‌وجوی دودویی),73,73,12,https://kunkurcomputer.ir/topics/dsa-analysis-divide
+computer-architecture,arch-cpu,ساختار پردازنده,arch-cpu-isa,مجموعه دستورها و حالت‌های آدرس‌دهی,73,73,11,https://kunkurcomputer.ir/topics/arch-cpu-isa
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-loops,تحلیل زمانی و شمارش اجرای حلقه‌ها,70,70,19,https://kunkurcomputer.ir/topics/dsa-analysis-loops
+statistics,st-dist,توزیع و ممان,st-dist-moments,امید، واریانس، کوواریانس و ممان‌ها,66,66,11,https://kunkurcomputer.ir/topics/st-dist-moments
+operating-systems,os-memory,حافظه و فایل,os-memory-virtual,حافظهٔ مجازی و جایگزینی صفحه,66,66,9,https://kunkurcomputer.ir/topics/os-memory-virtual
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-hashing,درهم‌سازی,63,63,13,https://kunkurcomputer.ir/topics/dsa-sorting-hashing
+artificial-intelligence,ai-search,عامل و جست‌وجو,ai-search-games,بازی‌ها و minimax,61,61,10,https://kunkurcomputer.ir/topics/ai-search-games
+artificial-intelligence,ai-logic,قید و منطق,ai-logic-csp,مسائل ارضای قید,60,60,8,https://kunkurcomputer.ir/topics/ai-logic-csp
+computer-architecture,arch-perf,کارایی و خط لوله,arch-perf-pipeline,خط لوله و مخاطرات,58,58,11,https://kunkurcomputer.ir/topics/arch-perf-pipeline
+operating-systems,os-memory,حافظه و فایل,os-memory-paging,صفحه‌بندی و بخش‌بندی,56,56,7,https://kunkurcomputer.ir/topics/os-memory-paging
+linear-algebra,la-spectral,ویژگی‌های طیفی,la-spectral-eigen,مقادیر و بردارهای ویژه، قطری‌سازی,55,55,15,https://kunkurcomputer.ir/topics/la-spectral-eigen
+statistics,st-prob,احتمال,st-prob-rv,متغیر تصادفی و توزیع,55,55,13,https://kunkurcomputer.ir/topics/st-prob-rv
+statistics,st-inference,استنتاج آماری,st-inference-estimation,نمونه‌گیری و برآورد,55,55,17,https://kunkurcomputer.ir/topics/st-inference-estimation
+operating-systems,os-process,فرایند و نخ,os-process-processes,فرایند، نخ و ارتباط بین فرایندها,55,55,14,https://kunkurcomputer.ir/topics/os-process-processes
+databases,db-model,مدل‌سازی و جبر رابطه‌ای,db-model-algebra,جبر رابطه‌ای و حساب رابطه‌ای,55,55,8,https://kunkurcomputer.ir/topics/db-model-algebra
+computer-architecture,arch-perf,کارایی و خط لوله,arch-perf-performance,کارایی و معیارهای آن,53,53,12,https://kunkurcomputer.ir/topics/arch-perf-performance
+digital-logic,dl-seq,مدارهای ترتیبی,dl-seq-flipflops,لچ و فلیپ‌فلاپ,51,51,13,https://kunkurcomputer.ir/topics/dl-seq-flipflops
+operating-systems,os-sync,هم‌روندی و بن‌بست,os-sync-critical,ناحیهٔ بحرانی و سمافور,51,51,5,https://kunkurcomputer.ir/topics/os-sync-critical
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-search,جست‌وجو در آرایه و ماتریس مرتب,48,48,14,https://kunkurcomputer.ir/topics/dsa-sorting-search
+artificial-intelligence,ai-search,عامل و جست‌وجو,ai-search-agents,عامل و فضای حالت,48,48,3,https://kunkurcomputer.ir/topics/ai-search-agents
+operating-systems,os-sync,هم‌روندی و بن‌بست,os-sync-deadlock,بن‌بست,47,47,6,https://kunkurcomputer.ir/topics/os-sync-deadlock
+artificial-intelligence,ai-prob,احتمال و یادگیری,ai-prob-bayes,شبکهٔ بیزی و استدلال احتمالی,47,47,5,https://kunkurcomputer.ir/topics/ai-prob-bayes
+automata,aut-regular,زبان‌ها و گرامرهای منظم,aut-regular-languages,تشخیص منظم بودن زبان,42,42,5,https://kunkurcomputer.ir/topics/aut-regular-languages
+computer-networks,net-network,شبکه و پیوند,net-network-link,Ethernet، وایرلس و تشخیص خطا,42,42,4,https://kunkurcomputer.ir/topics/net-network-link
+automata,aut-pda,ماشین‌های پشته‌ای,aut-pda-deterministic,ماشین پشته‌ای قطعی,41,41,1,https://kunkurcomputer.ir/topics/aut-pda-deterministic
+digital-logic,dl-comb,مدارهای ترکیبی,dl-comb-adders,جمع‌کننده و تفریق‌کننده,41,41,11,https://kunkurcomputer.ir/topics/dl-comb-adders
+operating-systems,os-memory,حافظه و فایل,os-memory-files,سیستم فایل، دیسک و ورودی/خروجی,41,41,3,https://kunkurcomputer.ir/topics/os-memory-files
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-linked-list,لیست پیوندی,40,40,12,https://kunkurcomputer.ir/topics/dsa-structures-linked-list
+statistics,st-dist,توزیع و ممان,st-dist-joint,توزیع توأم و شرطی,39,39,8,https://kunkurcomputer.ir/topics/st-dist-joint
+operating-systems,os-process,فرایند و نخ,os-process-structure,ساختار سیستم‌عامل,39,39,7,https://kunkurcomputer.ir/topics/os-process-structure
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-stack-queue,صف و پشته,38,38,6,https://kunkurcomputer.ir/topics/dsa-structures-stack-queue
+automata,aut-pda,ماشین‌های پشته‌ای,aut-pda-pda,ماشین پشته‌ای و هم‌ارزی با گرامر,38,38,6,https://kunkurcomputer.ir/topics/aut-pda-pda
+discrete-math,dm-sets,مجموعه، تابع و عدد,dm-sets-numbers,نظریهٔ اعداد و همنهشتی,38,38,8,https://kunkurcomputer.ir/topics/dm-sets-numbers
+artificial-intelligence,ai-prob,احتمال و یادگیری,ai-prob-learning,یادگیری و شبکهٔ عصبی,38,38,7,https://kunkurcomputer.ir/topics/ai-prob-learning
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-avl-b,AVL، درخت B و ساختارهای ذخیره‌سازی خارجی,36,36,7,https://kunkurcomputer.ir/topics/dsa-off-avl-b
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-other,مباحث دیگر,36,36,7,https://kunkurcomputer.ir/topics/dsa-off-other
+automata,aut-regular-props,خواص زبان‌های منظم,aut-regular-props-closure,خواص بستاری زبان‌های منظم,36,36,3,https://kunkurcomputer.ir/topics/aut-regular-props-closure
+automata,aut-basics,مقدمات: زبان، گرامر و اثبات,aut-basics-grammars,گرامرها و سلسله‌مراتب چامسکی,35,35,2,https://kunkurcomputer.ir/topics/aut-basics-grammars
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-balanced,درخت‌های متوازن (قرمز–سیاه),34,34,7,https://kunkurcomputer.ir/topics/dsa-advanced-balanced
+automata,aut-cfl-props,خواص زبان‌های مستقل از متن,aut-cfl-props-closure,خواص بستاری و زبان‌های غیرمستقل از متن,34,34,4,https://kunkurcomputer.ir/topics/aut-cfl-props-closure
+computer-networks,net-app,لایهٔ کاربرد و انتقال,net-app-transport,TCP، UDP و کنترل ازدحام,34,34,14,https://kunkurcomputer.ir/topics/net-app-transport
+databases,db-model,مدل‌سازی و جبر رابطه‌ای,db-model-er,مدل ER و EER,34,34,8,https://kunkurcomputer.ir/topics/db-model-er
+databases,db-model,مدل‌سازی و جبر رابطه‌ای,db-model-relational,مدل رابطه‌ای و قیود,34,34,7,https://kunkurcomputer.ir/topics/db-model-relational
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-lower-bound,درخت تصمیم و کران پایین,32,32,6,https://kunkurcomputer.ir/topics/dsa-sorting-lower-bound
+digital-logic,dl-comb,مدارهای ترکیبی,dl-comb-arith,مقایسه‌گر و مدارهای حسابی,32,32,15,https://kunkurcomputer.ir/topics/dl-comb-arith
+data-structures-algorithms,dsa-basics,مقدمات,dsa-basics-arrays,آرایه، ماتریس و نمایش در حافظه,31,31,4,https://kunkurcomputer.ir/topics/dsa-basics-arrays
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-backtracking,عقبگرد و شاخه‌وکران,31,31,20,https://kunkurcomputer.ir/topics/dsa-off-backtracking
+automata,aut-fa,ماشین‌های حالت متناهی,aut-fa-nfa,پذیرندهٔ متناهی غیرقطعی و تبدیل‌ها,31,31,5,https://kunkurcomputer.ir/topics/aut-fa-nfa
+databases,db-sql,SQL و طراحی,db-sql-indexing,نمایه و سازمان فایل,31,31,2,https://kunkurcomputer.ir/topics/db-sql-indexing
+automata,aut-cfl,زبان‌های مستقل از متن,aut-cfl-ambiguity,ابهام و زبان‌های ذاتاً مبهم,30,30,1,https://kunkurcomputer.ir/topics/aut-cfl-ambiguity
+digital-logic,dl-boolean,جبر بول و نمایش,dl-boolean-numbers,سیستم‌های عددی و کدها,30,30,12,https://kunkurcomputer.ir/topics/dl-boolean-numbers
+discrete-math,dm-graphs,رابطه، گراف و مدل محاسبات,dm-graphs-orders,ترتیب جزئی و جبر بول,29,29,4,https://kunkurcomputer.ir/topics/dm-graphs-orders
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-all-pairs,کوتاه‌ترین مسیر همهٔ زوج‌ها (فلوید),28,28,5,https://kunkurcomputer.ir/topics/dsa-off-all-pairs
+automata,aut-basics,مقدمات: زبان، گرامر و اثبات,aut-basics-languages,زبان‌ها، الفبا و عملیات روی زبان‌ها,28,28,0,https://kunkurcomputer.ir/topics/aut-basics-languages
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-randomized,تحلیل الگوریتم‌های تصادفی,27,27,5,https://kunkurcomputer.ir/topics/dsa-analysis-randomized
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-topological,ترتیب توپولوژیکی و مؤلفه‌های قویاً همبند,26,26,1,https://kunkurcomputer.ir/topics/dsa-advanced-topological
+computer-networks,net-network,شبکه و پیوند,net-network-ip,آدرس‌دهی IP,26,26,8,https://kunkurcomputer.ir/topics/net-network-ip
+automata,aut-computability,محاسبه‌پذیری و پیچیدگی,aut-computability-complexity,پیچیدگی محاسباتی، P و NP,25,25,1,https://kunkurcomputer.ir/topics/aut-computability-complexity
+statistics,st-inference,استنتاج آماری,st-inference-tests,آزمون فرض و تحلیل واریانس,25,25,9,https://kunkurcomputer.ir/topics/st-inference-tests
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-master,قضیهٔ اصلی,23,23,3,https://kunkurcomputer.ir/topics/dsa-analysis-master
+data-structures-algorithms,dsa-analysis,تحلیل الگوریتم,dsa-analysis-amortized,تحلیل سرشکن,23,23,4,https://kunkurcomputer.ir/topics/dsa-analysis-amortized
+programming-fundamentals,pf-control,کنترل و ساختار برنامه,pf-control-oop,C++، Java و شیءگرایی,23,23,0,https://kunkurcomputer.ir/topics/pf-control-oop
+computer-networks,net-network,شبکه و پیوند,net-network-routing,پروتکل‌های مسیریابی,22,22,5,https://kunkurcomputer.ir/topics/net-network-routing
+automata,aut-simplify,ساده‌سازی گرامرها,aut-simplify-normal-forms,فرم نرمال چامسکی و گرایباخ,21,21,1,https://kunkurcomputer.ir/topics/aut-simplify-normal-forms
+programming-fundamentals,pf-control,کنترل و ساختار برنامه,pf-control-arrays,آرایه، رشته و اشاره‌گر,21,21,0,https://kunkurcomputer.ir/topics/pf-control-arrays
+linear-algebra,la-systems,ماتریس و دستگاه خطی,la-systems-solve,دستگاه‌های خطی و رتبه,21,21,5,https://kunkurcomputer.ir/topics/la-systems-solve
+linear-algebra,la-spaces,فضاهای برداری,la-spaces-transforms,تبدیل خطی و ماتریس‌های متعامد,21,21,12,https://kunkurcomputer.ir/topics/la-spaces-transforms
+english,en-vocab,واژگان و اصطلاحات,en-vocab-technical,اصطلاحات تخصصی کامپیوتر,21,21,0,https://kunkurcomputer.ir/topics/en-vocab-technical
+databases,db-tx,تراکنش و سامانه,db-tx-concurrency,ACID و کنترل همروندی,21,21,1,https://kunkurcomputer.ir/topics/db-tx-concurrency
+automata,aut-cfl,زبان‌های مستقل از متن,aut-cfl-derivation,اشتقاق و درخت اشتقاق,20,20,5,https://kunkurcomputer.ir/topics/aut-cfl-derivation
+data-structures-algorithms,dsa-structures,داده‌ساختارهای پایه,dsa-structures-expression,درخت عبارت و تبدیل نگارش‌ها (میانوندی، پسوندی),19,19,1,https://kunkurcomputer.ir/topics/dsa-structures-expression
+data-structures-algorithms,dsa-sorting,مرتب‌سازی و انتخاب,dsa-sorting-linear,مرتب‌سازی خطی: شمارشی، مبنایی و سطلی,19,19,3,https://kunkurcomputer.ir/topics/dsa-sorting-linear
+linear-algebra,la-systems,ماتریس و دستگاه خطی,la-systems-decomposition,تجزیهٔ ماتریس (LU، QR، چولسکی),19,19,5,https://kunkurcomputer.ir/topics/la-systems-decomposition
+computer-networks,net-app,لایهٔ کاربرد و انتقال,net-app-application,HTTP، DNS و سرویس‌های اینترنت,19,19,10,https://kunkurcomputer.ir/topics/net-app-application
+automata,aut-regular,زبان‌ها و گرامرهای منظم,aut-regular-grammars,گرامرهای منظم و خطی,18,18,1,https://kunkurcomputer.ir/topics/aut-regular-grammars
+programming-fundamentals,pf-language,حل مسئله و زبان,pf-language-concepts,مفاهیم زبان‌های برنامه‌نویسی,18,18,0,https://kunkurcomputer.ir/topics/pf-language-concepts
+programming-fundamentals,pf-thinking,تفکر الگوریتمی,pf-thinking-recursion,بازگشت,18,18,0,https://kunkurcomputer.ir/topics/pf-thinking-recursion
+linear-algebra,la-systems,ماتریس و دستگاه خطی,la-systems-norms,نرم، عدد حالت و روش‌های تکراری,18,18,6,https://kunkurcomputer.ir/topics/la-systems-norms
+linear-algebra,la-spectral,ویژگی‌های طیفی,la-spectral-determinant,دترمینان و انواع ماتریس,18,18,3,https://kunkurcomputer.ir/topics/la-spectral-determinant
+computer-networks,net-arch,معماری شبکه,net-arch-delay,تأخیر و کیفیت سرویس,18,18,9,https://kunkurcomputer.ir/topics/net-arch-delay
+automata,aut-regular-props,خواص زبان‌های منظم,aut-regular-props-pumping,لم پمپاژ و زبان‌های نامنظم,17,17,1,https://kunkurcomputer.ir/topics/aut-regular-props-pumping
+data-structures-algorithms,dsa-off,طراحی الگوریتم: حریصانه، پویا، درخت پوشا، NP و …,dsa-off-string,تطابق رشته و الگوریتم‌های رشته,16,16,3,https://kunkurcomputer.ir/topics/dsa-off-string
+automata,aut-computability,محاسبه‌پذیری و پیچیدگی,aut-computability-halting,مسئلهٔ توقف، کاهش و PCP,16,16,1,https://kunkurcomputer.ir/topics/aut-computability-halting
+linear-algebra,la-systems,ماتریس و دستگاه خطی,la-systems-least-squares,کمترین مربعات,16,16,5,https://kunkurcomputer.ir/topics/la-systems-least-squares
+linear-algebra,la-spaces,فضاهای برداری,la-spaces-spaces,فضای برداری، پایه و تعامد,16,16,3,https://kunkurcomputer.ir/topics/la-spaces-spaces
+english,en-grammar,ساختار زبان,en-grammar-clauses,جمله‌واره‌ها، حروف ربط و ضمایر,16,16,0,https://kunkurcomputer.ir/topics/en-grammar-clauses
+data-structures-algorithms,dsa-advanced,داده‌ساختارهای پیشرفته و گراف,dsa-advanced-disjoint-sets,مجموعه‌های مجزا,15,15,1,https://kunkurcomputer.ir/topics/dsa-advanced-disjoint-sets
+operating-systems,os-sync,هم‌روندی و بن‌بست,os-sync-monitors,همگام‌سازی و مانیتور,15,15,1,https://kunkurcomputer.ir/topics/os-sync-monitors
+data-structures-algorithms,dsa-basics,مقدمات,dsa-basics-recursion,توابع بازگشتی و ردیابی آن‌ها,13,13,2,https://kunkurcomputer.ir/topics/dsa-basics-recursion
+programming-fundamentals,pf-control,کنترل و ساختار برنامه,pf-control-loops,شرط، حلقه و ردگیری برنامه,12,12,0,https://kunkurcomputer.ir/topics/pf-control-loops
+english,en-grammar,ساختار زبان,en-grammar-roles,مقایسه، شرطی‌ها و نقش کلمات,12,12,0,https://kunkurcomputer.ir/topics/en-grammar-roles
+automata,aut-cfl-props,خواص زبان‌های مستقل از متن,aut-cfl-props-pumping,لم پمپاژ مستقل از متن,11,11,0,https://kunkurcomputer.ir/topics/aut-cfl-props-pumping
+databases,db-tx,تراکنش و سامانه,db-tx-recovery,بازیابی,11,11,0,https://kunkurcomputer.ir/topics/db-tx-recovery
+automata,aut-simplify,ساده‌سازی گرامرها,aut-simplify-cyk,مسئلهٔ عضویت و CYK,10,10,0,https://kunkurcomputer.ir/topics/aut-simplify-cyk
+programming-fundamentals,pf-language,حل مسئله و زبان,pf-language-numbers,نمایش داده و اعداد، عملگرهای بیتی,10,10,0,https://kunkurcomputer.ir/topics/pf-language-numbers

@@ -26,8 +26,10 @@
 | منبع / ابزار | کاربرد | لینک مستقیم |
 |---|---|---|
 | **مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (شروع رایگان)** | دروس ۱-۲-۴، تست و فیلم رایگان، سپس خرید تک‌درس با حداقل هزینه | [kunkurcomputer.ir](https://kunkurcomputer.ir/) |
-| **نقشهٔ ۱۳۷ مبحث پرتکرار کنکور کامپیوتر ۱۴۰۶** | تعداد تست هر مبحث، جدول ۲۰ مبحث پرتست‌ترین و تمرین مستقیم | [kunkurcomputer.ir/topics](https://kunkurcomputer.ir/topics) |
+| **نقشهٔ ۱۳۷ مبحث پرتکرار کنکور کامپیوتر ۱۴۰۶** | تعداد تست هر مبحث (۸٬۱۹۹ سؤال)، جدول ۲۰ مبحث پرتست‌ترین و تمرین مستقیم | [kunkurcomputer.ir/topics](https://kunkurcomputer.ir/topics) |
+| **دروس و ضرایب کنکور ارشد کامپیوتر ۱۴۰۶** | جدول رسمی ۱۱ درس مجموعهٔ ۱۲۷۷ با ضرایب جدید ۱-۲-۴ | [kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406) |
 | **بانک آمار واقعی اپلای کامپیوتر (۱٬۱۳۶ تصمیم)** | ۱۷۲ پروفایل ناشناس، نرخ فاند ۵۰ دانشگاه، Fee Waiver و قالب Cold Email | [kunkurcomputer.ir/apply](https://kunkurcomputer.ir/apply) |
+| **شواهد دانشجویان و همایش اپلای دکتری میشیگان‌تک** | ویدیوی ۷۵ دقیقه‌ای همایش اپلای و هوش مصنوعی + ویس نمرهٔ A در PhD TOC آمریکا | [kunkurcomputer.ir/evidence#bahmani-michigan-tech](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech) |
 | **مرجع جامع دانشجویان کامپیوتر (چارت و ابزارها)** | چارت ۶ مسیر، گراف پیش‌نیاز، مبدل GPA 4.0، استعداد درخشان و جعبه ابزار فنی | [kunkurcomputer.ir/students](https://kunkurcomputer.ir/students) |
 | **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶** | جدول ۱۱ درس، ضرایب جدید (۱-۲-۴)، تغییرات و منابع | [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406) |
 | **تغییرات کنکور ارشد ۱۴۰۶ نسبت به ۱۴۰۵** | مقایسهٔ دقیق دروس اضافه‌شده و حذف‌شده در ۱۲۷۷، ۱۲۷۶ و ۱۲۰۹ | [kunkurcomputer.ir/guides/master-exam-changes-1406](https://kunkurcomputer.ir/guides/master-exam-changes-1406) |
@@ -90,6 +92,8 @@
 3. [`data/budget-cs-1209-1386-1405.csv`](./data/budget-cs-1209-1386-1405.csv) — تعداد سؤالات هستهٔ تخصصی علوم کامپیوتر (۱۲۰۹) در ۲۰ دوره (۱۳۸۶ تا ۱۴۰۵).
 4. [`data/rank-medians-1404-1405.csv`](./data/rank-medians-1404-1405.csv) — میانه، چارک اول، چارک سوم و تعداد تست خالص هر بخش در ۵ بازهٔ رتبه (۱–۳۰ تا ۱۰۰۱–۳۰۰۰).
 5. [`data/apply-top50-universities-summary.csv`](./data/apply-top50-universities-summary.csv) — آمار تجمیعی و ۱۰۰٪ ناشناس نرخ پذیرش و فاند ۵۰ دانشگاه برتر دنیا از ۱٬۱۳۶ تصمیم اپلای کامپیوتر ([نسخهٔ تعاملی](https://kunkurcomputer.ir/apply)).
+6. [`data/apply-172-profiles-anonymized.csv`](./data/apply-172-profiles-anonymized.csv) — ۱۷۲ پروفایل کاملاً ناشناس‌شدهٔ اپلای (بدون هیچ دادهٔ هویتی: معدل، تافل/آیلتس، وضعیت مقاله، فاند و دانشگاه‌های پذیرش‌شده).
+7. [`data/topics-137-frequency-1406.csv`](./data/topics-137-frequency-1406.csv) — فهرست ۱۳۷ مبحث پرتکرار سرفصل ۱۴۰۶ با مجموع ۸٬۱۹۹ سؤال رسمی کنکور، تعداد پاسخ تشریحی و سهم ۵ سال اخیر ([دایرکتوری تعاملی مباحث](https://kunkurcomputer.ir/topics)).
 
 ### نمونهٔ استفاده در Python
 

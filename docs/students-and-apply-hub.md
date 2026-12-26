@@ -7,6 +7,8 @@ Maintained by **[کنکور کامپیوتر — مرجع کنکور ارشد ک
 The aggregate summary file `data/apply-top50-universities-summary.csv` summarizes **1,136 real admission decisions** (458 acceptances, 233 funded offers) across **50 international universities** from 172 strictly anonymized Iranian CS/CE/EE applicant profiles (median GPA `17.47/20`, median TOEFL `104`, median IELTS `7.5`, 67% admitted without published papers). Zero personal identifiers are stored or published.
 
 - **Interactive Zero-Login Explorer & Cold Email / SOP Templates:** [بانک آمار واقعی اپلای کامپیوتر (kunkurcomputer.ir/apply)](https://kunkurcomputer.ir/apply)
+- **75-Minute PhD Apply & AI Seminar Video + Student Voice Testimonial (Michigan Tech PhD):** [همایش اپلای دکتری میشیگان‌تک و شواهد شاگردان (kunkurcomputer.ir/evidence#bahmani-michigan-tech)](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
+- **Zero-PII CSV Files:** `data/apply-top50-universities-summary.csv` · `data/apply-172-profiles-anonymized.csv` · `data/topics-137-frequency-1406.csv`
 - **Iranian 20-Point GPA to WES 4.0 & German Modified Bavarian Converter:** [مبدل معدل به GPA 4.0 و آلمان (kunkurcomputer.ir/gpa-convert)](https://kunkurcomputer.ir/gpa-convert)
 - **12-Month CS Apply Checklist (Cold Email, SOP, CV, Funding):** [چک‌لیست ۱۲ ماهه اپلای کامپیوتر](https://kunkurcomputer.ir/guides/apply-computer-science-checklist-cold-email-sop-cv)
 
