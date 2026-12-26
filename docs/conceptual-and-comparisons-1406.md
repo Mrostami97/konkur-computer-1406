@@ -54,3 +54,11 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Konkur English Grammar, Sentence Structure & CS Technical Terms (1406)**](https://kunkurcomputer.ir/guides/master-computer-english-grammar-and-cs-terms-1406)
 - [**Computer Science (Set 1209): Mathematical Logic & Computability Theory (1406)**](https://kunkurcomputer.ir/guides/computer-science-1209-mathematical-logic-and-computability-1406)
 - [**Exam Session 170-Minute Time Management & Answering Order (1406)**](https://kunkurcomputer.ir/guides/master-computer-1406-exam-session-time-management-and-order) · [**Free-First Courses & Test Bank**](https://kunkurcomputer.ir/products)
+
+## Core Weight-4/2 Exam Foundations & Without-Exam Routes (1406 Live — 643 URLs)
+
+- [**Master's Computer Without Exam (Brilliant Talents / Faragir) vs Konkur 1406**](https://kunkurcomputer.ir/guides/master-computer-without-exam-vs-konkur-1406) · [**Free Brilliant Talents Evaluator**](https://kunkurcomputer.ir/brilliant-talents)
+- [**Computer Architecture: IEEE-754 Floating Point, Booth Multiplication & CLA ALU (1406)**](https://kunkurcomputer.ir/guides/computer-architecture-floating-point-ieee754-and-alu-1406) · [**Interactive IEEE-754 Tool**](https://kunkurcomputer.ir/cs-tools)
+- [**Algorithms: Divide & Conquer, Master Theorem & Amortized Analysis (1406)**](https://kunkurcomputer.ir/guides/algorithms-divide-and-conquer-master-theorem-and-amortized-1406)
+- [**Digital Logic: Karnaugh Maps, Quine-McCluskey & Static/Dynamic Hazards (1406)**](https://kunkurcomputer.ir/guides/digital-logic-karnaugh-map-quine-mccluskey-and-hazards-1406) · [**Free K-Map Solver**](https://kunkurcomputer.ir/cs-tools)
+- [**Discrete Math: Relations, Posets, Lattices & Generating Functions (1406)**](https://kunkurcomputer.ir/guides/discrete-math-relations-posets-lattices-and-generating-functions-1406)
