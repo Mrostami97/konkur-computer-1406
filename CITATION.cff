@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use the 17-Year Iran CS/CE/IT Master's & PhD Konkur Question Budget or 137-Topic Syllabus Dataset, please cite it as below."
+title: "Iran Computer Engineering & IT Graduate Entrance Exam (Konkur) 17-Year Question Budget & 137-Topic Open Dataset (1386–1406)"
+type: dataset
+authors:
+  - family-names: "Rostami"
+    given-names: "Mohammad"
+    affiliation: "Konkur Computer (kunkurcomputer.ir)"
+version: "1.3.0"
+doi: "10.5281/zenodo.25643550"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+url: "https://kunkurcomputer.ir/budget"
+repository-code: "https://github.com/Mrostami97/konkur-computer-1406"
+keywords:
+  - konkur
+  - computer-engineering
+  - computer-science
+  - iran
+  - open-data
+  - persian
+  - exam-budget
+  - graduate-admissions
