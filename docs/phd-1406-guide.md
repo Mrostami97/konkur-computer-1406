@@ -14,3 +14,11 @@
 - [**جدول امتیازدهی مصاحبهٔ دکتری و شانس قبولی با معدل متوسط**](https://kunkurcomputer.ir/guides/phd-computer-interview-scoring-and-gpa)
 - [**جمع‌بندی یک ماه آخر تا ۱۶ بهمن و مدیریت روز آزمون**](https://kunkurcomputer.ir/guides/phd-computer-final-month-and-exam-day-1406)
 - [**مخزن محاسبه‌گر متن‌باز دکتری ۱۴۰۶ (JS + Python)**](https://github.com/Mrostami97/iran-cs-phd-1406-calculator)
+
+## Urgent 16-Bahman 1405 Logistics, Exam Pacing & IT-1276 / PhD-2358 Mastery Guides
+
+- [**PhD 1406 Exam Registration Card, Preliminary Scorecard & Interview Timeline (16 Bahman 1405)**](https://kunkurcomputer.ir/guides/phd-computer-registration-card-and-results-1406)
+- [**Master's 1406 Exam-Session Time Management & Answering Order (1-2-4 Structure)**](https://kunkurcomputer.ir/guides/master-computer-1406-exam-session-time-management-and-order)
+- [**Master's 1406 Late Registration Extension & Application Editing Guide**](https://kunkurcomputer.ir/guides/master-computer-registration-edit-and-late-deadline-1406)
+- [**Computer Networks Mastery Guide (IT 1276 & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-computer-networks-routing-tcp-and-security-1406)
+- [**Databases Mastery Guide (IT 1276 & PhD 2358)**](https://kunkurcomputer.ir/guides/it-1276-databases-transactions-acid-indexing-and-sql-1406)
