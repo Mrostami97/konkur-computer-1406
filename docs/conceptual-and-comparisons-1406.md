@@ -44,3 +44,13 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**100% Free Self-Study & Top-Rank Roadmap 1406**](https://kunkurcomputer.ir/guides/master-computer-free-courses-and-self-study-1406) · [**Free-First Courses & Question Bank Store**](https://kunkurcomputer.ir/products)
 - [**Top 10 Fatal Konkur Study Mistakes & 4-Week Percentage Recovery**](https://kunkurcomputer.ir/guides/master-computer-1406-study-mistakes-and-percentage-recovery)
 - [**Best Iranian Universities for CS Apply & PhD Abroad (1,136 Real Decisions)**](https://kunkurcomputer.ir/guides/master-computer-universities-apply-and-phd-abroad-ranking) · [**Interactive Apply Hub**](https://kunkurcomputer.ir/apply)
+
+## Advanced Exam-Chapter Mastery Guides (1406 Live — 638 URLs)
+
+- [**Statistics & Probability: Joint Distributions, CLT & MLE Estimation (1406)**](https://kunkurcomputer.ir/guides/statistics-joint-distributions-clt-and-estimation-1406)
+- [**Data Structures: AVL, Red-Black, B-Tree & Sorting Complexities (1406)**](https://kunkurcomputer.ir/guides/data-structures-avl-red-black-btree-and-sorting-1406)
+- [**Operating Systems: Disk Scheduling, i-node File Systems & I/O (1406)**](https://kunkurcomputer.ir/guides/operating-systems-disk-scheduling-and-inode-file-systems-1406)
+- [**Computer Architecture: Addressing Modes, Interrupts & DMA (1406)**](https://kunkurcomputer.ir/guides/computer-architecture-addressing-modes-interrupts-and-dma-1406)
+- [**Konkur English Grammar, Sentence Structure & CS Technical Terms (1406)**](https://kunkurcomputer.ir/guides/master-computer-english-grammar-and-cs-terms-1406)
+- [**Computer Science (Set 1209): Mathematical Logic & Computability Theory (1406)**](https://kunkurcomputer.ir/guides/computer-science-1209-mathematical-logic-and-computability-1406)
+- [**Exam Session 170-Minute Time Management & Answering Order (1406)**](https://kunkurcomputer.ir/guides/master-computer-1406-exam-session-time-management-and-order) · [**Free-First Courses & Test Bank**](https://kunkurcomputer.ir/products)
