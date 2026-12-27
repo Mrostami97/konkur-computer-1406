@@ -29,3 +29,8 @@
 - [**1405 PhD Official Booklets & Answer Keys Archive (Free PDF)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys/1405/phd) · [**PhD 1406 Calculator (1-5-5)**](https://kunkurcomputer.ir/phd)
 
 - [**PhD 2354 Advanced Algorithms: Randomized (Las Vegas/Monte Carlo) & Approximation (PTAS/FPTAS)**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-algorithms-randomized-and-approximation-1406)
+
+### Advanced OS & Distributed Systems for PhD 2354 (1406)
+
+- [**PhD 2354 Advanced OS & Distributed Systems: Lamport/Vector Clocks, CAP, Paxos/Raft & PBFT**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-os-distributed-systems-consensus-1406)
+- [**PhD 2354 Interactive 1-5-5 Score Calculator & 177 Free Official Booklets**](https://kunkurcomputer.ir/phd)
