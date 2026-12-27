@@ -104,3 +104,11 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Data Structures: Binomial/Fibonacci Heaps, Segment Tree & Fenwick (BIT)**](https://kunkurcomputer.ir/guides/data-structures-balanced-heaps-fibonacci-binomial-and-segment-tree-1406)
 - [**Digital Logic: Shift Registers, Ring/Johnson Counters & Setup/Hold Timing**](https://kunkurcomputer.ir/guides/digital-logic-counters-shift-registers-ring-johnson-and-timing-1406)
 - [**Sharif vs University of Tehran vs Amirkabir MSc Labs, Syllabus & Apply Comparison**](https://kunkurcomputer.ir/guides/master-computer-1406-sharif-tehran-aut-syllabus-and-labs-comparison) · [**137 High-Frequency Syllabus Topics Hub**](https://kunkurcomputer.ir/topics)
+
+## Phase 100 Capstone Milestone (678 Live Zero-Defect URLs — All 11 Master 1406 Subjects, IT 1276, CS 1209 & PhD 2354)
+
+- [**Complete 11-Subject Master Formula Sheet (1406 — Code 1277 Weights 1-2-4)**](https://kunkurcomputer.ir/guides/master-computer-1406-complete-formula-sheet-all-11-subjects)
+- [**PhD 2354 Advanced OS & Distributed Systems (Lamport/Vector Clocks, CAP, Paxos/Raft & PBFT)**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-os-distributed-systems-consensus-1406)
+- [**IT 1276 Web Architecture: HTTP/1.1 vs HTTP/2 vs HTTP/3 (QUIC), REST, CDN & Microservices**](https://kunkurcomputer.ir/guides/it-1276-web-architecture-rest-http3-cdn-and-microservices-1406)
+- [**Exam Psychology: Burnout Recovery, Perfectionism & Exam-Day Anxiety Protocol (1406)**](https://kunkurcomputer.ir/guides/master-computer-1406-mental-health-burnout-and-exam-anxiety-guide)
+- [**CS 1209 Graph Algorithms & Combinatorial Optimization (Hall, Konig, Menger, Brooks & LP Duality)**](https://kunkurcomputer.ir/guides/computer-science-1209-graph-algorithms-and-combinatorial-optimization-1406)
