@@ -87,3 +87,12 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Discrete Math: Number Theory, Modular Arithmetic, Euler φ, CRT & RSA**](https://kunkurcomputer.ir/guides/discrete-math-number-theory-modular-arithmetic-and-rsa-1406)
 - [**Linear Algebra (New 1406): Positive Definite (Sylvester), Gram-Schmidt, QR & Least Squares**](https://kunkurcomputer.ir/guides/linear-algebra-quadratic-forms-positive-definite-and-gram-schmidt-1406)
 - [**IT (Set 1276) & Security: AES Modes (ECB/CBC/CTR), RSA, Digital Signatures, TLS & Attacks**](https://kunkurcomputer.ir/guides/it-1276-information-security-cryptography-aes-tls-and-attacks-1406)
+
+## Modern Deep Learning, C++ OOP/STL, Multicore MESI, CS-1209 & PhD-2354 (668 Live URLs)
+
+- [**AI Deep Learning: Backprop, CNN Output/Params, LSTM & Transformer Self-Attention**](https://kunkurcomputer.ir/guides/artificial-intelligence-neural-networks-backprop-cnn-and-transformers-1406)
+- [**Programming Fundamentals (New 1406): C++ OOP, Virtual/vtable, Templates & STL Complexities**](https://kunkurcomputer.ir/guides/programming-fundamentals-cpp-oop-polymorphism-templates-and-stl-1406)
+- [**Computer Architecture: Multicore, MESI Cache Coherence, False Sharing & SIMD/GPU**](https://kunkurcomputer.ir/guides/computer-architecture-multicore-cache-coherence-mesi-and-simd-1406)
+- [**CS (Set 1209): Numerical Analysis (Newton, Lagrange, Simpson) & Linear Optimization**](https://kunkurcomputer.ir/guides/computer-science-1209-numerical-analysis-and-optimization-1406)
+- [**PhD (Set 2354): Randomized (Las Vegas/Monte Carlo/Karger) & Approximation Algorithms (FPTAS)**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-algorithms-randomized-and-approximation-1406)
+- [**Complete Curated 260+ Guides Directory (1-Click Crawl Hub)**](https://kunkurcomputer.ir/guides) · [**8,123-Question Free-First Bank**](https://kunkurcomputer.ir/questions/subjects)
