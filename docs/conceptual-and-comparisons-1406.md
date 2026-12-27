@@ -96,3 +96,11 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**CS (Set 1209): Numerical Analysis (Newton, Lagrange, Simpson) & Linear Optimization**](https://kunkurcomputer.ir/guides/computer-science-1209-numerical-analysis-and-optimization-1406)
 - [**PhD (Set 2354): Randomized (Las Vegas/Monte Carlo/Karger) & Approximation Algorithms (FPTAS)**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-algorithms-randomized-and-approximation-1406)
 - [**Complete Curated 260+ Guides Directory (1-Click Crawl Hub)**](https://kunkurcomputer.ir/guides) · [**8,123-Question Free-First Bank**](https://kunkurcomputer.ir/questions/subjects)
+
+## Complete 673-URL Milestone: Linux Syscalls, Logic, Advanced Heaps, Timing & Top-3 Labs (1406)
+
+- [**OS: Linux Syscalls (fork, exec, wait, Zombie/Orphan, Pipes & Signals)**](https://kunkurcomputer.ir/guides/operating-systems-linux-syscalls-fork-exec-pipes-and-signals-1406)
+- [**Discrete Math: Propositional & Predicate Logic, Equivalences & Induction**](https://kunkurcomputer.ir/guides/discrete-math-propositional-predicate-logic-proofs-and-induction-1406)
+- [**Data Structures: Binomial/Fibonacci Heaps, Segment Tree & Fenwick (BIT)**](https://kunkurcomputer.ir/guides/data-structures-balanced-heaps-fibonacci-binomial-and-segment-tree-1406)
+- [**Digital Logic: Shift Registers, Ring/Johnson Counters & Setup/Hold Timing**](https://kunkurcomputer.ir/guides/digital-logic-counters-shift-registers-ring-johnson-and-timing-1406)
+- [**Sharif vs University of Tehran vs Amirkabir MSc Labs, Syllabus & Apply Comparison**](https://kunkurcomputer.ir/guides/master-computer-1406-sharif-tehran-aut-syllabus-and-labs-comparison) · [**137 High-Frequency Syllabus Topics Hub**](https://kunkurcomputer.ir/topics)
