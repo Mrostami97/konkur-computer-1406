@@ -27,3 +27,5 @@
 
 - [**Writing a 3-Page PhD Research Proposal, SOP & Advisor Outreach Email (1406)**](https://kunkurcomputer.ir/guides/phd-computer-1406-research-proposal-sop-and-advisor-email-guide)
 - [**1405 PhD Official Booklets & Answer Keys Archive (Free PDF)**](https://kunkurcomputer.ir/guides/booklets-and-answer-keys/1405/phd) · [**PhD 1406 Calculator (1-5-5)**](https://kunkurcomputer.ir/phd)
+
+- [**PhD 2354 Advanced Algorithms: Randomized (Las Vegas/Monte Carlo) & Approximation (PTAS/FPTAS)**](https://kunkurcomputer.ir/guides/phd-computer-2354-advanced-algorithms-randomized-and-approximation-1406)
