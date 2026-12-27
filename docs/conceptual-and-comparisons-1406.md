@@ -74,3 +74,16 @@ Complete conceptual formula sheets for all 11 official Master's Computer Enginee
 - [**Computer Architecture: Hardwired vs Microprogrammed Control & RISC/CISC (1406)**](https://kunkurcomputer.ir/guides/computer-architecture-microprogrammed-vs-hardwired-control-1406)
 - [**Data Structures: Hashing, Collision Resolution, Bloom Filters & Tries (1406)**](https://kunkurcomputer.ir/guides/data-structures-hashing-collision-skip-lists-and-tries-1406)
 - [**Statistics: Hypothesis Testing (α/β/Power), Confidence Intervals & Linear Regression**](https://kunkurcomputer.ir/guides/statistics-hypothesis-testing-confidence-intervals-and-regression-1406)
+
+## Full Textbook-to-Exam Coverage Milestone (1406 Live — 663 Zero-Defect URLs)
+
+- [**OS: Contiguous Memory Allocation (First/Best/Worst Fit), Segmentation & Buddy/Slab**](https://kunkurcomputer.ir/guides/operating-systems-contiguous-memory-segmentation-and-buddy-1406)
+- [**Computer Architecture: RAID Levels (0–6, 10), SSD/Flash & Bus Arbitration**](https://kunkurcomputer.ir/guides/computer-architecture-raid-levels-ssd-and-bus-arbitration-1406)
+- [**Algorithms: Network Flow (Max-Flow Min-Cut), Edmonds-Karp & Bipartite Matching**](https://kunkurcomputer.ir/guides/algorithms-network-flow-max-flow-min-cut-and-bipartite-matching-1406)
+- [**Algorithms: String Matching (KMP Prefix Function, Rabin-Karp & Boyer-Moore)**](https://kunkurcomputer.ir/guides/data-structures-strings-kmp-rabin-karp-and-suffix-trees-1406)
+- [**Automata: DFA/NFA Subset Construction, Myhill-Nerode Minimization, Arden & Mealy/Moore**](https://kunkurcomputer.ir/guides/automata-finite-automata-dfa-nfa-minimization-and-mealy-moore-1406)
+- [**AI: STRIPS Planning, GraphPlan Mutex, MDP Bellman Equations & Q-Learning/SARSA**](https://kunkurcomputer.ir/guides/artificial-intelligence-planning-mdp-reinforcement-learning-1406)
+- [**Digital Logic: ROM, PLA, PAL, FPGA, Memory Expansion & Hamming Codes**](https://kunkurcomputer.ir/guides/digital-logic-verilog-rom-pla-pal-and-memory-expansion-1406)
+- [**Discrete Math: Number Theory, Modular Arithmetic, Euler φ, CRT & RSA**](https://kunkurcomputer.ir/guides/discrete-math-number-theory-modular-arithmetic-and-rsa-1406)
+- [**Linear Algebra (New 1406): Positive Definite (Sylvester), Gram-Schmidt, QR & Least Squares**](https://kunkurcomputer.ir/guides/linear-algebra-quadratic-forms-positive-definite-and-gram-schmidt-1406)
+- [**IT (Set 1276) & Security: AES Modes (ECB/CBC/CTR), RSA, Digital Signatures, TLS & Attacks**](https://kunkurcomputer.ir/guides/it-1276-information-security-cryptography-aes-tls-and-attacks-1406)
