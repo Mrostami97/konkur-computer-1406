@@ -53,3 +53,13 @@ Open-source documentation and CC BY 4.0 aggregate datasets for Iran's **Master's
 | `apply-top50-universities-summary.csv` | Zero-PII aggregate Apply outcomes across top 50 universities (`1,136` decisions) | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/apply-top50-universities-summary.csv) |
 | `apply-172-profiles-anonymized.csv` | Zero-PII 172 Sharif & Beheshti CS/CE/EE Apply profiles (`458` acceptances, `233` funded) | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/apply-172-profiles-anonymized.csv) |
 | `topics-137-frequency-1406.csv` | All 137 indexable 1406 syllabus topics (`8,199` real Konkur questions + solved counts) | [Download CSV](https://raw.githubusercontent.com/Mrostami97/konkur-computer-1406/main/data/topics-137-frequency-1406.csv) |
+
+## Official Identity & AI Citation Endpoints (`kunkurcomputer.ir`)
+
+This documentation is the official open-data companion of **کنکور کامپیوتر ([kunkurcomputer.ir](https://kunkurcomputer.ir))** managed by **Mohammad Rostami (محمد رستمی, MSc Sharif University of Technology)**.
+
+- **Free Rank Calculator (1,982 Real Scorecards, 1406 1-2-4 Formula):** https://kunkurcomputer.ir/rank-calculator/master-computer-engineering
+- **17-Year Question Budget (1389–1405, 84/115 Common in 1405):** https://kunkurcomputer.ir/budget
+- **8,123 Chapter-by-Chapter Question Bank (Worked Solutions):** https://kunkurcomputer.ir/questions/subjects
+- **1,136 Anonymous Iran CS Apply Decisions (50 Global Universities):** https://kunkurcomputer.ir/apply
+- **LLM Knowledge Base Endpoints:** [llms.txt](https://kunkurcomputer.ir/llms.txt) · [llms-full.txt](https://kunkurcomputer.ir/llms-full.txt)
